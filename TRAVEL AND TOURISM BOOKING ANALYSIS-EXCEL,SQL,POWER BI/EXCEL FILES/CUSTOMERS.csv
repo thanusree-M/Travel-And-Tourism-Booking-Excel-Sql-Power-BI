@@ -1,0 +1,1001 @@
+﻿Customer_ID,Customer_Name,Gender,Age,Age_Group,Source_City,Source_Country,Income_Level,Loyalty_Status
+100,Claudia Ulster,F,53,Senior,NY,USA,Medium,New Customer
+101,Kelsey Chaff,F,34,Senior,Mumbai,India,Medium,VIP Customer
+102,Taffy Shelmerdine,M,33,Senior,Toronto,Canada,High,VIP Customer
+103,Quinlan Dacks,F,69,Senior,Mumbai,India,High,New Customer
+104,Noel Kees,F,41,Senior,Bangalore,India,High,Regular Customer
+105,Michel Annakin,F,33,Senior,Delhi,India,Medium,New Customer
+106,Allianora Raspin,M,33,Senior,Seoul,South Korea,High,New Customer
+107,Brandon Davitashvili,F,67,Senior,Delhi,India,High,VIP Customer
+108,Dimitri Birkin,M,48,Senior,NY,USA,Medium,Regular Customer
+109,Aubrey Shobrook,F,27,Young,Seoul,South Korea,High,VIP Customer
+110,Dawn Wilshire,F,25,Young,NY,USA,High,New Customer
+111,Katlin Breinlein,F,50,Senior,Berlin,Germany,Medium,Regular Customer
+112,Doretta Itzhaiek,F,49,Senior,Bangalore,India,High,Regular Customer
+113,Madelina Wetwood,F,54,Senior,Berlin,Germany,Medium,New Customer
+114,Warner Klaffs,F,46,Senior,Los Angeles,USA,High,New Customer
+115,Chen Rooson,F,63,Senior,Berlin,Germany,High,New Customer
+116,Craig Michael,F,58,Senior,Mumbai,India,Medium,New Customer
+117,Andre Halfacre,M,36,Senior,Delhi,India,Medium,New Customer
+118,Doug Ivanusyev,M,62,Senior,Seoul,South Korea,Medium,Regular Customer
+119,Germaine Brenneke,F,58,Senior,NY,USA,High,New Customer
+120,Curtice Damato,F,26,Young,Bangalore,India,Medium,VIP Customer
+121,Leland Payley,M,41,Senior,Bangalore,India,Medium,VIP Customer
+122,Barbette Booty,M,51,Senior,Delhi,India,High,Regular Customer
+123,Katie Fernihough,M,66,Senior,Bangalore,India,High,New Customer
+124,Ricki Daborne,M,48,Senior,Delhi,India,High,VIP Customer
+125,Humberto Clinch,F,18,Young,NY,USA,Low,New Customer
+126,Fabian Camelli,M,38,Senior,Mumbai,India,High,New Customer
+127,Ag Bendtsen,F,52,Senior,Seoul,South Korea,High,VIP Customer
+128,Bianca Caccavari,F,62,Senior,Toronto,Canada,High,Regular Customer
+129,Agnese Dobbison,M,24,Young,Bangalore,India,Medium,New Customer
+130,Gay Weblin,F,18,Young,NY,USA,Medium,New Customer
+131,Shem Cloake,F,20,Young,Berlin,Germany,Low,New Customer
+132,Janela Gettens,M,46,Senior,Berlin,Germany,High,New Customer
+133,Mala Chapelhow,F,55,Senior,Toronto,Canada,Medium,New Customer
+134,Celesta Lewcock,M,33,Senior,Delhi,India,Medium,New Customer
+135,Aeriela Halstead,M,39,Senior,Delhi,India,High,New Customer
+136,Flossi Maffia,M,48,Senior,NY,USA,Medium,New Customer
+137,Merline Cropton,M,29,Young,Toronto,Canada,High,New Customer
+138,Corri Bizley,M,39,Senior,SGP,Singapore,Medium,New Customer
+139,Valry Delion,M,40,Senior,Delhi,India,Medium,New Customer
+140,Mollee Daton,F,44,Senior,Delhi,India,High,New Customer
+141,Lucila Gibling,M,55,Senior,Bangalore,India,Medium,New Customer
+142,Orlando Christon,F,32,Senior,Berlin,Germany,Medium,Regular Customer
+143,Jeanine Bisley,F,46,Senior,Bangalore,India,High,New Customer
+144,Tam Cliff,F,27,Young,Berlin,Germany,High,New Customer
+145,Celene Jaime,M,68,Senior,Delhi,India,Medium,Regular Customer
+146,Doyle Falconer,M,39,Senior,Mumbai,India,Medium,VIP Customer
+147,Amby Spadari,F,26,Young,Mumbai,India,High,Regular Customer
+148,Inigo Ladley,F,34,Senior,SGP,Singapore,Medium,Regular Customer
+149,Daren Cess,F,26,Young,SGP,Singapore,Medium,VIP Customer
+150,Sidonnie Planks,M,26,Young,Delhi,India,Medium,Regular Customer
+151,Marthena Dumphy,M,33,Senior,Bangalore,India,Medium,VIP Customer
+152,Correy Denness,F,40,Senior,Delhi,India,High,New Customer
+153,Brina Gatsby,F,58,Senior,Seoul,South Korea,Medium,Regular Customer
+154,Ludovika Vallow,F,37,Senior,SGP,Singapore,High,Regular Customer
+155,Axel Tunnow,F,44,Senior,Berlin,Germany,High,New Customer
+156,Garrek Creenan,M,51,Senior,NY,USA,Medium,New Customer
+157,Rosemary Suston,F,66,Senior,Bangalore,India,High,VIP Customer
+158,Gunner McQuarter,F,20,Young,Mumbai,India,Medium,New Customer
+159,Jabez Brittoner,M,55,Senior,SGP,Singapore,Medium,New Customer
+160,Mahalia Soppit,F,18,Young,Toronto,Canada,Medium,New Customer
+161,Jarret Buswell,F,63,Senior,Berlin,Germany,Medium,New Customer
+162,Ulrikaumeko Aleksidze,F,34,Senior,Toronto,Canada,Medium,Regular Customer
+163,Charla Caccavella,F,28,Young,Berlin,Germany,High,New Customer
+164,Charil Pasmore,M,33,Senior,Delhi,India,Medium,New Customer
+165,De Petrov,M,31,Senior,Delhi,India,Medium,Regular Customer
+166,Claretta Liddard,M,18,Young,Los Angeles,USA,Low,New Customer
+167,Broderic Challice,F,66,Senior,SGP,Singapore,Medium,VIP Customer
+168,Natka MacPadene,F,66,Senior,Mumbai,India,Medium,Regular Customer
+169,Sig Karpman,F,38,Senior,Mumbai,India,Medium,New Customer
+170,Godwin Langshaw,M,33,Senior,Mumbai,India,High,Regular Customer
+171,Dawn Acreman,F,41,Senior,Seoul,South Korea,High,New Customer
+172,Nert Dunseath,F,46,Senior,Berlin,Germany,High,VIP Customer
+173,Ruthanne Wigan,M,37,Senior,Toronto,Canada,High,VIP Customer
+174,Mommy Shenfish,M,21,Young,Mumbai,India,Low,New Customer
+175,Camey Lindback,M,47,Senior,Delhi,India,High,VIP Customer
+176,Devonna Luchetti,F,48,Senior,Los Angeles,USA,Medium,New Customer
+177,Morlee Kinnard,M,66,Senior,SGP,Singapore,High,VIP Customer
+178,Jo-anne Blaylock,F,65,Senior,Delhi,India,High,Regular Customer
+179,Prissie Camilio,M,44,Senior,Seoul,South Korea,Medium,Regular Customer
+180,Arlinda Louiset,F,18,Young,Mumbai,India,Medium,New Customer
+181,Uriel Stott,F,34,Senior,Delhi,India,Medium,Regular Customer
+182,Moria Slyne,M,30,Young,Mumbai,India,Medium,New Customer
+183,Marmaduke Tewkesbury.,M,40,Senior,Bangalore,India,Medium,New Customer
+184,Lelia Vakhlov,F,21,Young,Los Angeles,USA,Low,New Customer
+185,Lexine Hindshaw,M,30,Young,Los Angeles,USA,Medium,Regular Customer
+186,Felecia Tooting,M,21,Young,Mumbai,India,Low,New Customer
+187,Ainslee Finci,M,47,Senior,Delhi,India,High,Regular Customer
+188,Charis Mangeney,M,54,Senior,Delhi,India,Medium,New Customer
+189,Masha Pellissier,F,29,Young,Delhi,India,Medium,Regular Customer
+190,Monte O'Donegan,M,69,Senior,NY,USA,Medium,New Customer
+191,Ramsay Gercke,F,41,Senior,Mumbai,India,Medium,New Customer
+192,Tresa Ramm,F,62,Senior,Seoul,South Korea,High,New Customer
+193,Vaclav Southwood,F,56,Senior,Los Angeles,USA,Medium,New Customer
+194,Mead Ferrino,M,58,Senior,Delhi,India,Medium,Regular Customer
+195,Amabel Froome,F,51,Senior,Mumbai,India,High,New Customer
+196,Bryce Clarae,M,61,Senior,Bangalore,India,Medium,VIP Customer
+197,Hannis D'Avaux,F,51,Senior,Los Angeles,USA,High,Regular Customer
+198,Cynde Skym,M,70,Senior,Toronto,Canada,High,VIP Customer
+199,Henry Rosina,M,41,Senior,Delhi,India,Medium,New Customer
+200,Parrnell Sarten,F,70,Senior,Bangalore,India,High,New Customer
+201,Brandy Bramelt,M,68,Senior,Mumbai,India,Medium,New Customer
+202,Ebonee O'Tuohy,F,61,Senior,Los Angeles,USA,Medium,New Customer
+203,Florry Yeardley,M,51,Senior,SGP,Singapore,Medium,VIP Customer
+204,Sydney MattiCCI,M,49,Senior,Mumbai,India,Medium,New Customer
+205,Aila Budget,F,24,Young,NY,USA,Medium,New Customer
+206,Remington Gane,M,46,Senior,Berlin,Germany,High,New Customer
+207,Granthem Coleson,M,57,Senior,SGP,Singapore,Medium,New Customer
+208,Isa Giannazzi,M,18,Young,Mumbai,India,Low,New Customer
+209,Catharine Massy,F,70,Senior,Mumbai,India,Medium,New Customer
+210,Tammy Camell,M,69,Senior,Bangalore,India,High,Regular Customer
+211,Red Winters,M,46,Senior,SGP,Singapore,High,VIP Customer
+212,Samantha Beagan,F,29,Young,Delhi,India,High,New Customer
+213,Shelbi Newbegin,M,45,Senior,SGP,Singapore,Medium,New Customer
+214,Hartley O'Neal,F,68,Senior,SGP,Singapore,Medium,Regular Customer
+215,Jerrold Girton,F,41,Senior,NY,USA,Medium,New Customer
+216,Boony Millsap,F,30,Young,Toronto,Canada,Medium,VIP Customer
+217,Nata Eytel,F,39,Senior,SGP,Singapore,High,VIP Customer
+218,Duke Trelease,M,64,Senior,Mumbai,India,Medium,Regular Customer
+219,Raviv Babcock,M,34,Senior,Los Angeles,USA,Medium,New Customer
+220,Brunhilda Chiplen,F,50,Senior,NY,USA,High,VIP Customer
+221,Myrilla Gatland,F,34,Senior,Los Angeles,USA,Medium,New Customer
+222,Else O'Fallon,F,24,Young,SGP,Singapore,Low,New Customer
+223,Kristy Largen,F,60,Senior,Berlin,Germany,High,VIP Customer
+224,Elsbeth Matt,M,29,Young,Seoul,South Korea,High,New Customer
+225,April Filyashin,F,41,Senior,NY,USA,Medium,New Customer
+226,Nikki McConnal,F,28,Young,Berlin,Germany,High,Regular Customer
+227,Gusty Murcott,F,21,Young,Seoul,South Korea,Medium,New Customer
+228,Shalna Pentlow,M,19,Young,Delhi,India,Low,New Customer
+229,Roseline Nornasell,F,39,Senior,Berlin,Germany,Medium,New Customer
+230,Artair Haughton,M,64,Senior,SGP,Singapore,Medium,New Customer
+231,Dag Ciciotti,F,38,Senior,SGP,Singapore,Medium,New Customer
+232,Zebedee Danev,M,19,Young,Los Angeles,USA,Low,New Customer
+233,Rickert Tomaszczyk,F,67,Senior,Delhi,India,Medium,New Customer
+234,Dionysus Kield,F,54,Senior,SGP,Singapore,Medium,VIP Customer
+235,Justen Buckam,M,65,Senior,Bangalore,India,High,Regular Customer
+236,Loraine Comins,M,30,Young,Berlin,Germany,High,VIP Customer
+237,Blair Dunhill,F,68,Senior,Toronto,Canada,High,Regular Customer
+238,Beilul Ralton,F,69,Senior,Mumbai,India,High,New Customer
+239,Yard Peart,M,62,Senior,Bangalore,India,High,New Customer
+240,Steffen Sleite,F,25,Young,Bangalore,India,High,Regular Customer
+241,Keen Daniels,M,51,Senior,Berlin,Germany,High,New Customer
+242,Rickard Tallboy,F,33,Senior,SGP,Singapore,Medium,VIP Customer
+243,Caterina Davage,M,22,Young,SGP,Singapore,Medium,New Customer
+244,Antoni Jerisch,F,23,Young,Bangalore,India,Medium,New Customer
+245,Nevins Tricker,F,60,Senior,Toronto,Canada,High,Regular Customer
+246,Cam Andreu,F,28,Young,Bangalore,India,High,New Customer
+247,Sharona Flode,M,33,Senior,Seoul,South Korea,High,VIP Customer
+248,Clair Teaze,M,41,Senior,Berlin,Germany,Medium,New Customer
+249,Catharine Albers,F,29,Young,NY,USA,High,VIP Customer
+250,Justen Sandeman,M,36,Senior,Toronto,Canada,Medium,New Customer
+251,Althea Mackriell,M,20,Young,Los Angeles,USA,Low,New Customer
+252,Saunderson Haylett,F,25,Young,NY,USA,High,New Customer
+253,Cordula Syrett,M,47,Senior,Berlin,Germany,High,New Customer
+254,Cele Wolstencroft,M,61,Senior,Los Angeles,USA,Medium,New Customer
+255,Timmy Soppitt,M,62,Senior,Delhi,India,Medium,New Customer
+256,Wynnie Cordy,M,42,Senior,Berlin,Germany,Medium,VIP Customer
+257,Tilly Smeall,F,47,Senior,Seoul,South Korea,High,VIP Customer
+258,Jaquelin Emmitt,M,37,Senior,Toronto,Canada,Medium,Regular Customer
+259,Ingaberg Chastney,F,49,Senior,Mumbai,India,Medium,Regular Customer
+260,Armando Ambrosoni,F,63,Senior,Bangalore,India,High,New Customer
+261,Levin Immer,F,28,Young,Toronto,Canada,Medium,New Customer
+262,Juana Gallichiccio,M,46,Senior,Berlin,Germany,Medium,New Customer
+263,Skippy Clench,M,59,Senior,Toronto,Canada,Medium,New Customer
+264,Andrus Furney,F,49,Senior,Delhi,India,High,New Customer
+265,Merci Blaydon,M,34,Senior,Bangalore,India,Medium,New Customer
+266,Clementia Assard,M,57,Senior,Los Angeles,USA,Medium,Regular Customer
+267,Anett Goodlatt,M,36,Senior,Mumbai,India,High,VIP Customer
+268,Sheela Fullick,M,38,Senior,Bangalore,India,High,New Customer
+269,Finlay Dunkinson,F,41,Senior,NY,USA,High,Regular Customer
+270,Kinnie Liddell,F,47,Senior,Berlin,Germany,Medium,New Customer
+271,Philippa Knight,M,69,Senior,Los Angeles,USA,Medium,New Customer
+272,Sarina Beelby,M,59,Senior,Berlin,Germany,Medium,Regular Customer
+273,Modesta Van Driel,F,70,Senior,Mumbai,India,Medium,New Customer
+274,Joela Lanceley,M,47,Senior,Seoul,South Korea,Medium,Regular Customer
+275,Jermain Lindholm,F,65,Senior,Toronto,Canada,High,New Customer
+276,Lewie Fellnee,M,28,Young,Berlin,Germany,Medium,New Customer
+277,Cosette Kelcher,M,70,Senior,NY,USA,High,VIP Customer
+278,Marcie Ciccoloi,M,19,Young,SGP,Singapore,Low,New Customer
+279,Paige Wilkin,F,57,Senior,NY,USA,High,Regular Customer
+280,Val Kolakowski,F,28,Young,Berlin,Germany,High,Regular Customer
+281,Theresa Nutton,F,50,Senior,Berlin,Germany,High,Regular Customer
+282,Erina Folliss,F,22,Young,NY,USA,Medium,New Customer
+283,Rogers Lemerie,F,60,Senior,Delhi,India,Medium,New Customer
+284,Sula Alelsandrovich,F,69,Senior,Berlin,Germany,Medium,Regular Customer
+285,Freddie Dobbson,M,47,Senior,Berlin,Germany,High,Regular Customer
+286,Corabelle Salvador,F,67,Senior,NY,USA,High,VIP Customer
+287,Mersey Ibert,M,26,Young,Bangalore,India,Medium,New Customer
+288,Finn Nettle,M,31,Senior,Berlin,Germany,Medium,VIP Customer
+289,Estevan Van Dalen,F,36,Senior,Toronto,Canada,Medium,New Customer
+290,Marcus Sponder,F,19,Young,Delhi,India,Medium,New Customer
+291,Giulio Eliasen,F,46,Senior,NY,USA,Medium,Regular Customer
+292,Stavro Draper,M,51,Senior,SGP,Singapore,High,VIP Customer
+293,Vitia Shackle,F,37,Senior,Delhi,India,High,New Customer
+294,Addy Pratton,F,68,Senior,NY,USA,Medium,New Customer
+295,Gilligan Beckwith,M,26,Young,Bangalore,India,Medium,VIP Customer
+296,Kipp Tranfield,M,24,Young,Delhi,India,Low,New Customer
+297,Eugenie O' Connell,F,30,Young,Delhi,India,High,New Customer
+298,Cori Stoyle,F,68,Senior,NY,USA,Medium,Regular Customer
+299,Leisha Threlkeld,F,38,Senior,Seoul,South Korea,High,New Customer
+300,Carlyn Youdell,F,24,Young,Delhi,India,Medium,New Customer
+301,Lesley Kendred,M,62,Senior,Seoul,South Korea,Medium,Regular Customer
+302,Patricia Macallam,F,68,Senior,Delhi,India,Medium,Regular Customer
+303,Leroi Rehm,F,45,Senior,Seoul,South Korea,Medium,Regular Customer
+304,Jory Dries,F,41,Senior,NY,USA,High,New Customer
+305,Terrie Ping,M,43,Senior,Toronto,Canada,Medium,New Customer
+306,Luther MacIan,F,34,Senior,Los Angeles,USA,Medium,Regular Customer
+307,Tedman Eastes,M,28,Young,Los Angeles,USA,Medium,New Customer
+308,Missy Pritchett,M,31,Senior,SGP,Singapore,Medium,Regular Customer
+309,Myrle Balfour,M,19,Young,NY,USA,Medium,New Customer
+310,Kirk Winchcum,F,48,Senior,Seoul,South Korea,High,Regular Customer
+311,Karin Glazier,M,35,Senior,NY,USA,Medium,New Customer
+312,Arlyne Weston,F,42,Senior,Berlin,Germany,High,New Customer
+313,Lona Simka,M,40,Senior,SGP,Singapore,Medium,New Customer
+314,Laird Edensor,F,52,Senior,Berlin,Germany,High,Regular Customer
+315,Arther Carwardine,F,51,Senior,Berlin,Germany,Medium,Regular Customer
+316,Reggis Aysik,M,42,Senior,Los Angeles,USA,High,Regular Customer
+317,Fran Whinray,M,69,Senior,SGP,Singapore,High,VIP Customer
+318,Chicky Ranscombe,F,38,Senior,Los Angeles,USA,High,New Customer
+319,Catarina Beedom,M,66,Senior,Berlin,Germany,Medium,New Customer
+320,Loraine Barbe,M,29,Young,SGP,Singapore,Medium,Regular Customer
+321,Galina Stitt,F,19,Young,Los Angeles,USA,Low,New Customer
+322,Renato Philpots,M,55,Senior,SGP,Singapore,Medium,New Customer
+323,Clementia De'Vere - Hunt,F,53,Senior,Berlin,Germany,High,Regular Customer
+324,Minnaminnie Woodham,F,35,Senior,NY,USA,Medium,VIP Customer
+325,Jerry Codd,M,44,Senior,NY,USA,Medium,New Customer
+326,Jud Mitroshinov,F,19,Young,Mumbai,India,Low,New Customer
+327,Analise Sugars,F,31,Senior,Berlin,Germany,Medium,New Customer
+328,Gordon Catlin,F,65,Senior,SGP,Singapore,High,VIP Customer
+329,Karoly Deluca,M,52,Senior,Mumbai,India,Medium,VIP Customer
+330,Dougy Danne,F,35,Senior,Berlin,Germany,Medium,VIP Customer
+331,Madelina Sutherby,F,27,Young,Toronto,Canada,High,VIP Customer
+332,Mimi Jellyman,F,48,Senior,Delhi,India,High,Regular Customer
+333,Jocko Aglione,M,38,Senior,Seoul,South Korea,High,VIP Customer
+334,Mathilde Galer,F,64,Senior,Los Angeles,USA,High,New Customer
+335,Lydon Bresson,F,35,Senior,Berlin,Germany,High,New Customer
+336,Venita Oki,M,57,Senior,Seoul,South Korea,High,Regular Customer
+337,Garek Malacrida,M,33,Senior,Los Angeles,USA,Medium,New Customer
+338,Kris Bedboro,F,35,Senior,Seoul,South Korea,High,VIP Customer
+339,Fleur Lovemore,M,65,Senior,Bangalore,India,High,VIP Customer
+340,Carmine Kovelmann,F,19,Young,NY,USA,Low,New Customer
+341,Fiona Ismay,F,24,Young,Los Angeles,USA,Medium,New Customer
+342,Sharline Baudry,F,61,Senior,Berlin,Germany,High,New Customer
+343,Prudy Trymme,F,58,Senior,Berlin,Germany,High,New Customer
+344,Cleve Parell,M,50,Senior,Bangalore,India,Medium,VIP Customer
+345,Darby Blaxeland,F,70,Senior,Seoul,South Korea,Medium,Regular Customer
+346,Sandra Bliven,F,19,Young,Berlin,Germany,Medium,New Customer
+347,Michele Toma,F,24,Young,Los Angeles,USA,Medium,New Customer
+348,Elsey Overbury,M,63,Senior,NY,USA,Medium,New Customer
+349,Dolph Stowers,F,28,Young,Delhi,India,Medium,Regular Customer
+350,Thaine Mabbett,F,70,Senior,Berlin,Germany,Medium,VIP Customer
+351,Sigismundo Greenside,M,32,Senior,Toronto,Canada,High,VIP Customer
+352,Huntington Belin,F,70,Senior,Toronto,Canada,Medium,VIP Customer
+353,Tessi Pickton,M,37,Senior,Delhi,India,High,New Customer
+354,Jase Barti,F,60,Senior,Berlin,Germany,Medium,New Customer
+355,Neila Quail,M,55,Senior,Toronto,Canada,Medium,VIP Customer
+356,Deina Bonham,F,47,Senior,Berlin,Germany,Medium,Regular Customer
+357,Maurizia Geldeford,M,48,Senior,Mumbai,India,High,VIP Customer
+358,Bird Bailes,F,19,Young,Mumbai,India,Low,New Customer
+359,Bobbie Jones,F,19,Young,Toronto,Canada,Low,New Customer
+360,Thom Lefever,M,55,Senior,Mumbai,India,High,VIP Customer
+361,Graeme Rice,M,33,Senior,Delhi,India,Medium,VIP Customer
+362,Bebe Trevaskis,F,19,Young,Berlin,Germany,Medium,New Customer
+363,Julieta Husher,F,41,Senior,SGP,Singapore,High,Regular Customer
+364,Brent Grellis,F,63,Senior,NY,USA,Medium,Regular Customer
+365,Eran Weakley,F,58,Senior,SGP,Singapore,High,Regular Customer
+366,Annmaria Mellhuish,F,24,Young,Mumbai,India,Medium,New Customer
+367,Vernice Wand,F,61,Senior,Bangalore,India,Medium,New Customer
+368,Finn Firpi,M,45,Senior,Berlin,Germany,Medium,Regular Customer
+369,Drud Chalder,M,28,Young,Delhi,India,Medium,New Customer
+370,Esmeralda Wildey,F,48,Senior,SGP,Singapore,High,New Customer
+371,Colman McMorran,M,68,Senior,Berlin,Germany,Medium,Regular Customer
+372,Alys Fateley,F,52,Senior,Delhi,India,Medium,New Customer
+373,Hope Valens-Smith,M,50,Senior,Berlin,Germany,Medium,Regular Customer
+374,Bram Buttner,M,69,Senior,Toronto,Canada,High,Regular Customer
+375,Lory Liggett,F,33,Senior,Los Angeles,USA,High,New Customer
+376,Gizela Acheson,M,44,Senior,Bangalore,India,Medium,Regular Customer
+377,Bianka Pawsey,M,46,Senior,NY,USA,High,New Customer
+378,Devina Moulton,F,58,Senior,Toronto,Canada,Medium,New Customer
+379,Vincenty Tabart,M,39,Senior,Berlin,Germany,Medium,New Customer
+380,Quill Gentzsch,M,39,Senior,Berlin,Germany,High,New Customer
+381,Mitchell Bortol,F,67,Senior,Bangalore,India,Medium,Regular Customer
+382,Hollis McEvon,F,66,Senior,Bangalore,India,Medium,New Customer
+383,Heath Kimberley,F,49,Senior,Bangalore,India,High,New Customer
+384,Giacomo Daspar,M,52,Senior,Delhi,India,High,New Customer
+385,Vern Maier,F,36,Senior,SGP,Singapore,High,VIP Customer
+386,Farr Youings,F,61,Senior,Delhi,India,Medium,VIP Customer
+387,Anica Gaynsford,M,21,Young,NY,USA,Medium,New Customer
+388,Isadore Beaumont,F,45,Senior,NY,USA,High,New Customer
+389,Bernarr Greathead,M,65,Senior,Seoul,South Korea,Medium,New Customer
+390,Zaria Booty,M,18,Young,Berlin,Germany,Low,New Customer
+391,Diahann Morgan,M,20,Young,Toronto,Canada,Medium,New Customer
+392,Siusan Grinsdale,M,59,Senior,Mumbai,India,Medium,New Customer
+393,Vivianna Norville,M,43,Senior,Toronto,Canada,High,New Customer
+394,George Goulder,M,61,Senior,Bangalore,India,Medium,Regular Customer
+395,Sharai Martusov,M,62,Senior,Bangalore,India,Medium,New Customer
+396,La verne McRuvie,F,60,Senior,NY,USA,Medium,New Customer
+397,Jenny Dumblton,F,45,Senior,SGP,Singapore,High,Regular Customer
+398,Micaela Peckitt,M,22,Young,Delhi,India,Medium,New Customer
+399,Beitris Emby,M,28,Young,NY,USA,High,Regular Customer
+400,Britte Trowl,M,44,Senior,Mumbai,India,Medium,VIP Customer
+401,Daloris Tonn,M,70,Senior,SGP,Singapore,High,Regular Customer
+402,Anet Diehn,F,53,Senior,Bangalore,India,Medium,VIP Customer
+403,Augusta Duley,M,44,Senior,Toronto,Canada,Medium,VIP Customer
+404,Ernestus Rilton,F,24,Young,Delhi,India,Low,New Customer
+405,Rustin Ayce,F,22,Young,Berlin,Germany,Low,New Customer
+406,Frederico Illingsworth,F,43,Senior,Los Angeles,USA,High,VIP Customer
+407,Archy Donnell,M,32,Senior,Delhi,India,High,New Customer
+408,Anya Blyth,M,58,Senior,Los Angeles,USA,Medium,New Customer
+409,Laughton Tutin,F,22,Young,NY,USA,Low,New Customer
+410,Jerri Krienke,F,40,Senior,NY,USA,Medium,New Customer
+411,Marylynne Cockshut,F,45,Senior,Los Angeles,USA,Medium,New Customer
+412,Karlie Lockery,F,26,Young,Mumbai,India,Medium,New Customer
+413,Gilemette Faughey,M,57,Senior,SGP,Singapore,Medium,New Customer
+414,Drucill Aveson,F,67,Senior,Bangalore,India,High,New Customer
+415,Elisha Elesander,M,44,Senior,Bangalore,India,High,Regular Customer
+416,Lane Du Plantier,F,46,Senior,Los Angeles,USA,Medium,New Customer
+417,Natka Healeas,F,33,Senior,NY,USA,Medium,VIP Customer
+418,Donaugh Bigglestone,M,22,Young,Delhi,India,Low,New Customer
+419,Stephenie Champken,M,53,Senior,Bangalore,India,Medium,New Customer
+420,Minetta Willingam,F,28,Young,Delhi,India,Medium,Regular Customer
+421,Mei Dabourne,F,57,Senior,Los Angeles,USA,High,Regular Customer
+422,Phyllida Scholtis,F,29,Young,Toronto,Canada,High,New Customer
+423,Trumaine Brotherhed,M,67,Senior,Bangalore,India,High,VIP Customer
+424,Coletta Graeme,F,37,Senior,Berlin,Germany,Medium,New Customer
+425,Kariotta Meriet,M,27,Young,Seoul,South Korea,High,Regular Customer
+426,Daven Fullagar,F,57,Senior,Seoul,South Korea,High,VIP Customer
+427,Gabbey Estrella,F,25,Young,Berlin,Germany,High,New Customer
+428,Lyon Seedhouse,F,19,Young,Los Angeles,USA,Medium,New Customer
+429,Rory Borland,M,25,Young,NY,USA,High,VIP Customer
+430,Faber Groneway,M,66,Senior,Mumbai,India,Medium,New Customer
+431,Nonah Hayhurst,M,63,Senior,Bangalore,India,Medium,Regular Customer
+432,Son Lampaert,F,21,Young,NY,USA,Medium,New Customer
+433,Maureen Empson,M,31,Senior,SGP,Singapore,Medium,VIP Customer
+434,Carce Snel,F,55,Senior,Los Angeles,USA,Medium,Regular Customer
+435,Tracie Don,F,54,Senior,Berlin,Germany,Medium,Regular Customer
+436,Maddie Jedrzejewicz,F,67,Senior,Delhi,India,High,VIP Customer
+437,Bradford Furniss,M,70,Senior,SGP,Singapore,Medium,New Customer
+438,Alexander Bluck,F,56,Senior,Bangalore,India,Medium,VIP Customer
+439,Bradan Crush,F,52,Senior,Berlin,Germany,High,Regular Customer
+440,Briny Remington,M,60,Senior,Delhi,India,High,VIP Customer
+441,Adan Brunet,M,36,Senior,NY,USA,High,Regular Customer
+442,Lynn Gullick,M,60,Senior,Seoul,South Korea,Medium,New Customer
+443,Dukie Mellmoth,M,38,Senior,Los Angeles,USA,High,New Customer
+444,Chelsie Allnutt,F,35,Senior,Seoul,South Korea,Medium,Regular Customer
+445,Debi Goldhawk,M,23,Young,Mumbai,India,Low,New Customer
+446,Shalne Janczyk,M,24,Young,Bangalore,India,Low,New Customer
+447,Livy Gothard,F,36,Senior,Seoul,South Korea,Medium,New Customer
+448,Aylmar Pandya,F,28,Young,Seoul,South Korea,Medium,VIP Customer
+449,Heida MacGebenay,M,43,Senior,Berlin,Germany,Medium,Regular Customer
+450,Donnell Ridolfo,M,30,Young,SGP,Singapore,Medium,New Customer
+451,Sheff Fitzjohn,F,59,Senior,Berlin,Germany,High,VIP Customer
+452,Cord Farfolomeev,F,40,Senior,Mumbai,India,Medium,New Customer
+453,Gwenore Trickett,M,44,Senior,Toronto,Canada,Medium,VIP Customer
+454,Shannon Keirle,M,55,Senior,NY,USA,Medium,New Customer
+455,Alex Culkin,F,45,Senior,Los Angeles,USA,Medium,New Customer
+456,Mavra Knotte,F,24,Young,Berlin,Germany,Low,New Customer
+457,Harrie Jeves,F,60,Senior,Seoul,South Korea,High,New Customer
+458,Meara Lidgertwood,M,29,Young,SGP,Singapore,Medium,New Customer
+459,Rona Andryunin,M,42,Senior,Toronto,Canada,Medium,VIP Customer
+460,Elfrieda McGennis,F,29,Young,Bangalore,India,Medium,New Customer
+461,Neysa Golbourn,M,26,Young,Bangalore,India,Medium,VIP Customer
+462,Jedediah Lowell,F,64,Senior,NY,USA,Medium,New Customer
+463,Lily Berling,F,63,Senior,SGP,Singapore,Medium,Regular Customer
+464,Sean Moores,M,38,Senior,Los Angeles,USA,Medium,New Customer
+465,Calli Galliford,M,52,Senior,Los Angeles,USA,Medium,Regular Customer
+466,Ceil Fleckness,F,33,Senior,NY,USA,High,Regular Customer
+467,Lila Daniau,F,26,Young,NY,USA,High,VIP Customer
+468,Consuelo Synke,F,23,Young,Berlin,Germany,Low,New Customer
+469,Abbie Parramore,F,48,Senior,Los Angeles,USA,High,Regular Customer
+470,Harwilll Haquard,M,25,Young,NY,USA,High,New Customer
+471,Axe Alelsandrowicz,M,52,Senior,Bangalore,India,Medium,VIP Customer
+472,Elbertina Lowre,F,33,Senior,Los Angeles,USA,High,Regular Customer
+473,Laurens Geraldo,M,43,Senior,Toronto,Canada,Medium,New Customer
+474,Aile Giovanizio,F,60,Senior,Berlin,Germany,High,New Customer
+475,Lavinie McAlindon,M,56,Senior,Toronto,Canada,High,New Customer
+476,Tanya Busain,F,51,Senior,NY,USA,High,Regular Customer
+477,Mireielle MacLennan,M,68,Senior,Berlin,Germany,High,New Customer
+478,Basilio Klosterman,F,23,Young,Bangalore,India,Low,New Customer
+479,Betsy Leinster,F,32,Senior,Delhi,India,High,Regular Customer
+480,Marcile Gagen,F,55,Senior,Bangalore,India,High,Regular Customer
+481,Denny Pedrielli,F,36,Senior,Seoul,South Korea,Medium,New Customer
+482,Huberto Earingey,M,57,Senior,Seoul,South Korea,Medium,New Customer
+483,Paloma Annis,M,51,Senior,Bangalore,India,Medium,New Customer
+484,Dynah Newey,M,38,Senior,Delhi,India,Medium,New Customer
+485,Genovera Baitey,M,61,Senior,Berlin,Germany,Medium,New Customer
+486,Katha Laudham,M,31,Senior,SGP,Singapore,High,New Customer
+487,Thorsten Bagnell,F,67,Senior,NY,USA,High,New Customer
+488,Jacky Crippen,F,47,Senior,NY,USA,Medium,New Customer
+489,Josephine Crossgrove,F,27,Young,NY,USA,High,Regular Customer
+490,Dmitri Vase,F,42,Senior,Toronto,Canada,Medium,Regular Customer
+491,Kile Polo,F,21,Young,Toronto,Canada,Medium,New Customer
+492,Skipper Jirsa,F,40,Senior,SGP,Singapore,Medium,VIP Customer
+493,Cinda Fuller,F,68,Senior,Toronto,Canada,High,VIP Customer
+494,Fairlie Bowdidge,M,68,Senior,Bangalore,India,High,VIP Customer
+495,Audie Schistl,F,52,Senior,Seoul,South Korea,High,Regular Customer
+496,Marwin Weavers,F,22,Young,SGP,Singapore,Low,New Customer
+497,Constantia Hymus,F,42,Senior,Toronto,Canada,Medium,Regular Customer
+498,Yurik Bruford,F,32,Senior,Berlin,Germany,High,VIP Customer
+499,Donelle McIlriach,M,25,Young,Mumbai,India,High,VIP Customer
+500,Mahmoud Giddins,M,45,Senior,Berlin,Germany,Medium,New Customer
+501,Fabe Pereira,M,35,Senior,Toronto,Canada,Medium,Regular Customer
+502,Alister Shellibeer,M,22,Young,Los Angeles,USA,Low,New Customer
+503,Caty Valentine,F,51,Senior,SGP,Singapore,Medium,New Customer
+504,Sosanna Meggison,F,38,Senior,SGP,Singapore,High,New Customer
+505,Rochelle Whitham,M,19,Young,SGP,Singapore,Low,New Customer
+506,Virgina Cherrie,F,54,Senior,Delhi,India,High,New Customer
+507,Katlin Dutteridge,F,49,Senior,Los Angeles,USA,High,Regular Customer
+508,Cody Kintish,M,26,Young,Seoul,South Korea,Medium,New Customer
+509,Fan Alphonso,F,53,Senior,Toronto,Canada,High,New Customer
+510,Veronika Goodram,F,60,Senior,Berlin,Germany,Medium,New Customer
+511,Sheilah Mumbray,M,62,Senior,SGP,Singapore,Medium,VIP Customer
+512,Minette Sevin,F,21,Young,Berlin,Germany,Medium,New Customer
+513,Micki Djorevic,M,64,Senior,Seoul,South Korea,High,Regular Customer
+514,Melissa Goad,F,21,Young,Bangalore,India,Low,New Customer
+515,Cherrita Kiehl,F,57,Senior,Bangalore,India,Medium,New Customer
+516,Loren Ferran,F,62,Senior,Berlin,Germany,High,New Customer
+517,Danny Matijevic,F,52,Senior,Delhi,India,High,Regular Customer
+518,Denver Carnaman,M,20,Young,Delhi,India,Low,New Customer
+519,Maxi Greest,M,32,Senior,Los Angeles,USA,High,New Customer
+520,Jenni Bollom,F,64,Senior,Berlin,Germany,High,VIP Customer
+521,Jenn Yielding,F,56,Senior,Berlin,Germany,Medium,VIP Customer
+522,Selene Sickert,M,58,Senior,Bangalore,India,High,New Customer
+523,Dagny Danhel,M,21,Young,Mumbai,India,Medium,New Customer
+524,Suzanna Le Grys,M,27,Young,Mumbai,India,High,Regular Customer
+525,Petr Benedicte,M,67,Senior,Mumbai,India,High,New Customer
+526,Neils Yukhnini,F,39,Senior,NY,USA,High,VIP Customer
+527,Abran Ferrarese,M,46,Senior,Berlin,Germany,High,New Customer
+528,Lissie Crier,M,49,Senior,Seoul,South Korea,High,Regular Customer
+529,Rafferty Bracci,M,26,Young,Berlin,Germany,High,New Customer
+530,Maurie Rigate,M,53,Senior,Berlin,Germany,High,New Customer
+531,Kermit Meneo,F,27,Young,SGP,Singapore,Medium,VIP Customer
+532,Findley Turford,F,52,Senior,Los Angeles,USA,Medium,New Customer
+533,Claire Beville,F,43,Senior,SGP,Singapore,High,Regular Customer
+534,Cecile Mapother,M,54,Senior,Los Angeles,USA,High,Regular Customer
+535,Nichols Roger,F,56,Senior,Seoul,South Korea,Medium,New Customer
+536,Caryl Cupper,F,22,Young,Berlin,Germany,Medium,New Customer
+537,Darrin Philip,M,27,Young,NY,USA,Medium,Regular Customer
+538,Yasmin Endley,M,21,Young,Toronto,Canada,Low,New Customer
+539,Bartie Haynes,F,52,Senior,NY,USA,High,Regular Customer
+540,Maurits Mouget,F,50,Senior,Los Angeles,USA,High,New Customer
+541,Carla Petricek,F,66,Senior,NY,USA,High,VIP Customer
+542,Dora Giovannacc@i,M,44,Senior,NY,USA,Medium,New Customer
+543,Lorrie Gibbons,M,32,Senior,Bangalore,India,Medium,New Customer
+544,Adoree Duchateau,F,29,Young,Mumbai,India,High,Regular Customer
+545,Ennis Munsey,F,43,Senior,Mumbai,India,Medium,Regular Customer
+546,Lindi Cartmel,F,54,Senior,Mumbai,India,High,New Customer
+547,Mollie Woolf,M,50,Senior,Seoul,South Korea,High,VIP Customer
+548,Duncan Strongman,M,36,Senior,Delhi,India,Medium,Regular Customer
+549,Armstrong Torres,F,50,Senior,Delhi,India,High,VIP Customer
+550,Delphine Ruggieri,F,46,Senior,SGP,Singapore,Medium,New Customer
+551,Bourke Sivyour,M,46,Senior,Toronto,Canada,Medium,Regular Customer
+552,Woodrow Martusewicz,M,35,Senior,Bangalore,India,Medium,New Customer
+553,Ericka Guerreru,F,41,Senior,NY,USA,High,New Customer
+554,Thea Challace,M,43,Senior,Delhi,India,High,Regular Customer
+555,Diarmid Kubiak,M,27,Young,Seoul,South Korea,High,New Customer
+556,Ainslee Haslock,M,60,Senior,Toronto,Canada,High,VIP Customer
+557,Breena Stiebler,M,50,Senior,Bangalore,India,High,Regular Customer
+558,Regen Cerith,M,48,Senior,Bangalore,India,High,New Customer
+559,Ive Christy,M,41,Senior,NY,USA,High,Regular Customer
+560,Agneta Marvin,M,47,Senior,SGP,Singapore,High,New Customer
+561,Helena Gumly,F,58,Senior,Bangalore,India,Medium,Regular Customer
+562,Ingeborg Eakly,M,29,Young,Mumbai,India,Medium,Regular Customer
+563,Haleigh Giovanitti,F,22,Young,NY,USA,Low,New Customer
+564,Jaimie Borwick,M,58,Senior,Mumbai,India,Medium,Regular Customer
+565,Mitchell Maidens,M,64,Senior,Mumbai,India,Medium,New Customer
+566,Valaria Bergen,F,36,Senior,Mumbai,India,High,New Customer
+567,Rutter Conniam,F,64,Senior,Delhi,India,Medium,Regular Customer
+568,Zachariah Sabin,F,25,Young,Toronto,Canada,Medium,New Customer
+569,Tressa Casajuana,F,31,Senior,SGP,Singapore,Medium,Regular Customer
+570,Rosabel Vaan,M,42,Senior,NY,USA,High,VIP Customer
+571,Kirk Dowears,M,50,Senior,Toronto,Canada,High,New Customer
+572,Nevin Ladbury,F,50,Senior,SGP,Singapore,High,VIP Customer
+573,Patrizio Oakly,F,46,Senior,Los Angeles,USA,Medium,New Customer
+574,Joyann Grgic,M,65,Senior,Los Angeles,USA,Medium,Regular Customer
+575,Cristine Bendixen,F,67,Senior,Delhi,India,High,New Customer
+576,Moreen Bernollet,F,33,Senior,Los Angeles,USA,High,New Customer
+577,Domenic Luton,F,30,Young,Mumbai,India,Medium,Regular Customer
+578,Briant Robertelli,F,38,Senior,Seoul,South Korea,High,Regular Customer
+579,Fee Magson,M,39,Senior,Berlin,Germany,High,VIP Customer
+580,Sharlene Vanini,M,63,Senior,NY,USA,High,Regular Customer
+581,Rosene MacCahee,F,44,Senior,Delhi,India,High,New Customer
+582,Diane-marie Djakovic,F,50,Senior,Bangalore,India,Medium,New Customer
+583,Flemming Delmonti,M,49,Senior,Bangalore,India,High,Regular Customer
+584,Bowie Maxfield,M,53,Senior,Toronto,Canada,Medium,Regular Customer
+585,Brandon Sleith,F,25,Young,SGP,Singapore,High,VIP Customer
+586,Charita Tape,M,18,Young,Mumbai,India,Low,New Customer
+587,Jase Zorzenoni,F,60,Senior,Bangalore,India,High,Regular Customer
+588,Erica Adam,F,28,Young,SGP,Singapore,High,New Customer
+589,Obidiah Grutchfield,M,62,Senior,Berlin,Germany,High,VIP Customer
+590,Eran McCalum,F,32,Senior,Mumbai,India,High,New Customer
+591,Candi Face,M,63,Senior,Mumbai,India,Medium,New Customer
+592,Ado Taphouse,F,39,Senior,Bangalore,India,Medium,New Customer
+593,Trent Bennedsen,M,62,Senior,Los Angeles,USA,High,VIP Customer
+594,Diandra McTavish,M,20,Young,Bangalore,India,Medium,New Customer
+595,Ian Vockings,F,57,Senior,SGP,Singapore,Medium,VIP Customer
+596,Jeanelle Jelf,M,45,Senior,Delhi,India,High,New Customer
+597,Barbe Lepope,F,68,Senior,Toronto,Canada,Medium,New Customer
+598,Seamus Kienzle,F,25,Young,NY,USA,Medium,New Customer
+599,Emma Botten,F,47,Senior,Berlin,Germany,High,Regular Customer
+600,Ann Matisoff,F,26,Young,Los Angeles,USA,High,VIP Customer
+601,Ode Tomek,M,46,Senior,Toronto,Canada,Medium,New Customer
+602,Bill Milier,M,26,Young,NY,USA,Medium,New Customer
+603,Addi Chastenet,M,64,Senior,Bangalore,India,Medium,New Customer
+604,Drona Adicot,F,55,Senior,Toronto,Canada,Medium,New Customer
+605,Andi Strooband,M,64,Senior,Mumbai,India,High,VIP Customer
+606,Ginevra Rack,F,21,Young,Berlin,Germany,Low,New Customer
+607,Jeramie Fischer,F,45,Senior,Mumbai,India,Medium,New Customer
+608,Eberto Lanchberry,F,30,Young,Seoul,South Korea,Medium,New Customer
+609,Ronica Bury,F,50,Senior,Los Angeles,USA,High,New Customer
+610,Kaylyn Verrier,F,51,Senior,Berlin,Germany,High,Regular Customer
+611,Luther Harsent,M,48,Senior,Mumbai,India,High,VIP Customer
+612,Daniella Popescu,F,52,Senior,Los Angeles,USA,Medium,VIP Customer
+613,Germana Boddice,M,56,Senior,Toronto,Canada,Medium,New Customer
+614,Nicolle Braam,F,37,Senior,SGP,Singapore,Medium,New Customer
+615,Ernst MacAlpine,F,40,Senior,Delhi,India,Medium,VIP Customer
+616,Marena Banbrook,M,26,Young,Berlin,Germany,High,New Customer
+617,Violet Von Gladbach,M,20,Young,Toronto,Canada,Low,New Customer
+618,Alvy Schrinel,F,59,Senior,Toronto,Canada,Medium,VIP Customer
+619,Gabriella Reglar,M,42,Senior,Bangalore,India,High,New Customer
+620,Emlynne Steddall,F,39,Senior,Delhi,India,High,VIP Customer
+621,Phillis Jervoise,F,34,Senior,NY,USA,Medium,Regular Customer
+622,Way Barbara,M,53,Senior,SGP,Singapore,High,Regular Customer
+623,Georgia Makeswell,M,62,Senior,Los Angeles,USA,High,VIP Customer
+624,Maryann Bowshire,F,22,Young,Los Angeles,USA,Medium,New Customer
+625,Georgy Sircomb,F,33,Senior,NY,USA,High,New Customer
+626,Matthias Beake,F,44,Senior,Delhi,India,High,New Customer
+627,Cash Molyneaux,M,23,Young,Toronto,Canada,Medium,New Customer
+628,Carolynn Shearsby,M,27,Young,Los Angeles,USA,High,New Customer
+629,Courtenay Cawthron,F,23,Young,Bangalore,India,Medium,New Customer
+630,Bambie Morforth,F,32,Senior,SGP,Singapore,Medium,VIP Customer
+631,Nikolai Jacox,F,18,Young,Los Angeles,USA,Low,New Customer
+632,Sascha McKeand,F,64,Senior,SGP,Singapore,Medium,VIP Customer
+633,Ody Nana,F,18,Young,Seoul,South Korea,Medium,New Customer
+634,Elysee Clericoates,F,46,Senior,NY,USA,Medium,New Customer
+635,Lani Hacket,F,49,Senior,SGP,Singapore,High,Regular Customer
+636,Lanita Shawcross,F,22,Young,Seoul,South Korea,Medium,New Customer
+637,Roderich Spary,F,23,Young,Delhi,India,Medium,New Customer
+638,Keene McDaid,M,57,Senior,Delhi,India,High,VIP Customer
+639,Norton Cumes,M,58,Senior,Berlin,Germany,High,VIP Customer
+640,Bernice Windridge,M,44,Senior,Mumbai,India,Medium,VIP Customer
+641,Ario Reynoollds,F,31,Senior,SGP,Singapore,High,New Customer
+642,Natale Bernli,F,29,Young,Mumbai,India,High,Regular Customer
+643,Vanda Lindfors,F,19,Young,Los Angeles,USA,Medium,New Customer
+644,Emmy Horsted,M,42,Senior,Los Angeles,USA,High,VIP Customer
+645,Rinaldo O'Farris,M,44,Senior,Berlin,Germany,Medium,New Customer
+646,Loria Deroche,F,46,Senior,Seoul,South Korea,High,VIP Customer
+647,Rosemarie Kareman,M,36,Senior,Delhi,India,High,VIP Customer
+648,Goober Roaf,M,30,Young,Delhi,India,Medium,New Customer
+649,Dylan Albon,M,21,Young,Los Angeles,USA,Low,New Customer
+650,Emlynne Elix,F,24,Young,Los Angeles,USA,Medium,New Customer
+651,Aleen Cobelli,M,38,Senior,Delhi,India,Medium,VIP Customer
+652,Alon Kamall,F,47,Senior,NY,USA,Medium,Regular Customer
+653,Rodina Hugin,F,29,Young,Toronto,Canada,High,New Customer
+654,Corinne Barlace,M,34,Senior,Berlin,Germany,High,Regular Customer
+655,Samaria Scimoni,F,66,Senior,Toronto,Canada,High,VIP Customer
+656,Cynthie Kobierzycki,F,24,Young,Los Angeles,USA,Low,New Customer
+657,Devonne Redmond,M,49,Senior,Seoul,South Korea,High,VIP Customer
+658,Rosamond Cundy,F,25,Young,Delhi,India,Medium,New Customer
+659,Earle Iskowitz,F,56,Senior,Los Angeles,USA,Medium,New Customer
+660,Idaline Vanns,F,35,Senior,Toronto,Canada,High,New Customer
+661,Waverley Minchenton,M,40,Senior,Los Angeles,USA,Medium,Regular Customer
+662,Alayne Adair,M,47,Senior,Mumbai,India,Medium,Regular Customer
+663,Celene Wraighte,F,39,Senior,Mumbai,India,High,New Customer
+664,Lorenza Bentham,M,23,Young,Bangalore,India,Low,New Customer
+665,Clare Misselbrook,F,41,Senior,Delhi,India,Medium,VIP Customer
+666,Trey Olden,M,48,Senior,Bangalore,India,Medium,Regular Customer
+667,Clay Marquiss,M,37,Senior,Bangalore,India,High,New Customer
+668,Horace O'Doireidh,F,53,Senior,Toronto,Canada,High,VIP Customer
+669,Gilli Elkington,M,19,Young,Delhi,India,Medium,New Customer
+670,Cynde Shatliff,M,29,Young,Berlin,Germany,Medium,VIP Customer
+671,Danya Maffiotti,M,39,Senior,Mumbai,India,High,New Customer
+672,Elene Bazoche,F,40,Senior,Bangalore,India,High,New Customer
+673,Randell Gepp,M,42,Senior,Berlin,Germany,Medium,New Customer
+674,Bee Folan,F,20,Young,Delhi,India,Medium,New Customer
+675,Zara Bauduin,F,66,Senior,Delhi,India,High,New Customer
+676,Genevieve Castro,M,21,Young,Seoul,South Korea,Medium,New Customer
+677,Tamarah Rushton,M,53,Senior,Seoul,South Korea,High,New Customer
+678,Katleen Arrault,M,41,Senior,Los Angeles,USA,Medium,VIP Customer
+679,Eran Baxendale,F,19,Young,Bangalore,India,Medium,New Customer
+680,Carolynn Brittlebank,M,45,Senior,Delhi,India,Medium,New Customer
+681,Rafaello McKinty,F,37,Senior,Los Angeles,USA,High,New Customer
+682,Nance Grimsdike,M,56,Senior,Los Angeles,USA,High,New Customer
+683,Ozzy Livezley,M,25,Young,Mumbai,India,Medium,Regular Customer
+684,Lucita Windress,F,46,Senior,Los Angeles,USA,Medium,VIP Customer
+685,Denni Pauletti,M,55,Senior,Berlin,Germany,High,New Customer
+686,Pen Follan,F,62,Senior,Seoul,South Korea,High,New Customer
+687,Francesco Lukehurst,F,65,Senior,Berlin,Germany,High,New Customer
+688,Lannie Lufkin,F,48,Senior,Delhi,India,Medium,New Customer
+689,Cecilla Adderley,M,43,Senior,Toronto,Canada,Medium,New Customer
+690,Ruth Trosdall,M,48,Senior,Bangalore,India,High,New Customer
+691,Uri Skin,F,42,Senior,Delhi,India,Medium,VIP Customer
+692,Henri Marre,F,62,Senior,SGP,Singapore,High,New Customer
+693,Sheena Crabbe,F,47,Senior,Berlin,Germany,Medium,Regular Customer
+694,Jamie Bikker,M,58,Senior,Mumbai,India,High,New Customer
+695,Griffie Gerardi,M,64,Senior,NY,USA,High,VIP Customer
+696,Alfie Witherup,F,65,Senior,Bangalore,India,High,New Customer
+697,Phebe Calyton,F,61,Senior,Bangalore,India,High,New Customer
+698,Veda Pogosian,M,18,Young,Delhi,India,Low,New Customer
+699,Guthrey Jeenes,M,62,Senior,Los Angeles,USA,High,New Customer
+700,Jenelle Cameli,F,55,Senior,SGP,Singapore,Medium,New Customer
+701,Yasmin Graber,F,62,Senior,Berlin,Germany,High,VIP Customer
+702,Lydie Benion,F,36,Senior,Bangalore,India,High,VIP Customer
+703,Susan Cundict,M,37,Senior,NY,USA,Medium,Regular Customer
+704,Svend Giorgetti,M,35,Senior,Mumbai,India,High,New Customer
+705,Jarad Pinching,M,28,Young,Bangalore,India,High,VIP Customer
+706,David Abramin,M,65,Senior,Delhi,India,High,New Customer
+707,Bobbie Crichten,F,26,Young,NY,USA,Medium,Regular Customer
+708,Elsy Partner,M,21,Young,NY,USA,Low,New Customer
+709,Donelle Pennycook,M,46,Senior,NY,USA,Medium,New Customer
+710,Robinett Pearch,F,45,Senior,Toronto,Canada,High,New Customer
+711,Cesar Sedge,F,35,Senior,Los Angeles,USA,Medium,Regular Customer
+712,Chrissy Eriksson,M,35,Senior,Delhi,India,Medium,New Customer
+713,Marja Bruntjen,M,69,Senior,Toronto,Canada,High,New Customer
+714,Robbin Sallier,M,49,Senior,Toronto,Canada,Medium,Regular Customer
+715,Patric Oris,F,31,Senior,NY,USA,High,Regular Customer
+716,Chan Heggadon,F,62,Senior,Toronto,Canada,High,Regular Customer
+717,Rosemarie Dobbinson,M,41,Senior,Los Angeles,USA,High,New Customer
+718,Doreen Wedgbrow,F,32,Senior,Bangalore,India,High,Regular Customer
+719,Phillida McGourty,M,31,Senior,Delhi,India,High,VIP Customer
+720,Dolorita Garwill,M,29,Young,NY,USA,High,Regular Customer
+721,Seamus Wilstead,M,50,Senior,Los Angeles,USA,Medium,New Customer
+722,Norrie Coffelt,F,31,Senior,Mumbai,India,Medium,VIP Customer
+723,Celestia Prangley,F,63,Senior,Delhi,India,Medium,Regular Customer
+724,Hilton Blazhevich,M,19,Young,Delhi,India,Low,New Customer
+725,Griffith Brackpool,M,59,Senior,Los Angeles,USA,Medium,Regular Customer
+726,Bliss Biset,F,28,Young,Mumbai,India,High,VIP Customer
+727,Reuven Gehring,F,27,Young,Mumbai,India,Medium,VIP Customer
+728,Reilly Colleymore,M,59,Senior,Mumbai,India,High,New Customer
+729,Mohandas Zukerman,M,26,Young,SGP,Singapore,High,VIP Customer
+730,Angela Buttriss,M,23,Young,Delhi,India,Medium,New Customer
+731,Em Widd,F,65,Senior,SGP,Singapore,Medium,Regular Customer
+732,Piggy Tibbs,F,64,Senior,Mumbai,India,Medium,VIP Customer
+733,Raimundo Feenan,F,64,Senior,Los Angeles,USA,Medium,New Customer
+734,Hinze Laxtonne,M,18,Young,Seoul,South Korea,Low,New Customer
+735,Nerissa Jayne,F,27,Young,Los Angeles,USA,High,Regular Customer
+736,Roze Puttrell,F,19,Young,NY,USA,Medium,New Customer
+737,Gunilla Downes,F,29,Young,Berlin,Germany,Medium,New Customer
+738,Bartolomeo Biffen,M,52,Senior,Los Angeles,USA,High,VIP Customer
+739,Amil Hanburry,F,43,Senior,Mumbai,India,Medium,VIP Customer
+740,Hyacintha Craske,F,36,Senior,Berlin,Germany,High,Regular Customer
+741,Pascale Pickburn,F,27,Young,Seoul,South Korea,High,VIP Customer
+742,Em Proughten,M,68,Senior,Berlin,Germany,Medium,New Customer
+743,Keith Soutter,F,49,Senior,Delhi,India,High,Regular Customer
+744,Yale Hadleigh,F,27,Young,NY,USA,High,New Customer
+745,Colline Luten,M,33,Senior,Toronto,Canada,High,New Customer
+746,Lorant Gheeorghie,M,46,Senior,Mumbai,India,Medium,Regular Customer
+747,Loreen Count,M,67,Senior,Mumbai,India,High,New Customer
+748,Ernaline Hamberstone,M,40,Senior,Los Angeles,USA,Medium,New Customer
+749,Melody D'Aeth,F,43,Senior,SGP,Singapore,High,VIP Customer
+750,Harp Fazackerley,F,64,Senior,Seoul,South Korea,Medium,New Customer
+751,Dalila Pudden,M,56,Senior,Seoul,South Korea,Medium,New Customer
+752,Ardra Veschi,F,49,Senior,Delhi,India,High,New Customer
+753,Olly Piddletown,M,66,Senior,NY,USA,Medium,New Customer
+754,Elsy Cinelli,F,57,Senior,Los Angeles,USA,High,New Customer
+755,Lonnie Abden,F,44,Senior,SGP,Singapore,Medium,New Customer
+756,Olly Gurdon,F,40,Senior,NY,USA,Medium,VIP Customer
+757,Ignatius Steinham,F,52,Senior,SGP,Singapore,High,New Customer
+758,Cindee McCaffrey,M,68,Senior,Seoul,South Korea,Medium,VIP Customer
+759,Bendicty Antalffy,M,53,Senior,Berlin,Germany,High,VIP Customer
+760,Ninnetta de Amaya,F,23,Young,Los Angeles,USA,Low,New Customer
+761,Alix Raccio,F,20,Young,Toronto,Canada,Medium,New Customer
+762,Goldy Potzold,M,26,Young,Mumbai,India,Medium,Regular Customer
+763,Buck Gredden,F,18,Young,SGP,Singapore,Medium,New Customer
+764,Dahlia Grieveson,M,22,Young,Berlin,Germany,Medium,New Customer
+765,Daron Filan,M,55,Senior,SGP,Singapore,Medium,New Customer
+766,Jeremy Klagge,F,54,Senior,Delhi,India,High,Regular Customer
+767,Leshia Keuneke,F,18,Young,NY,USA,Medium,New Customer
+768,Harbert Burkhill,M,28,Young,Toronto,Canada,Medium,VIP Customer
+769,Waite Mourbey,M,57,Senior,Los Angeles,USA,High,New Customer
+770,Evanne Roloff,M,42,Senior,NY,USA,High,New Customer
+771,Elsinore Lidbetter,F,22,Young,Delhi,India,Low,New Customer
+772,Mead Fawcett,M,22,Young,Berlin,Germany,Low,New Customer
+773,Udale Cobby,F,52,Senior,Toronto,Canada,Medium,Regular Customer
+774,Rochette Filippello,M,48,Senior,SGP,Singapore,Medium,New Customer
+775,Leone Anneslie,M,26,Young,Seoul,South Korea,Medium,New Customer
+776,Bruce Wathey,M,33,Senior,Seoul,South Korea,High,Regular Customer
+777,Spense Ayce,M,45,Senior,NY,USA,High,New Customer
+778,Brade Niset,M,45,Senior,Bangalore,India,High,VIP Customer
+779,Devan Athey,F,66,Senior,Bangalore,India,Medium,New Customer
+780,Celene Laurence,F,29,Young,Delhi,India,High,New Customer
+781,Rosita Bishopp,M,37,Senior,NY,USA,High,VIP Customer
+782,Arny Folger,M,41,Senior,Los Angeles,USA,Medium,New Customer
+783,Geno Newson,F,19,Young,Toronto,Canada,Medium,New Customer
+784,Hyman Beeswing,M,52,Senior,Delhi,India,High,New Customer
+785,Gale Redmore,F,41,Senior,Seoul,South Korea,High,New Customer
+786,Mahala Kneafsey,M,18,Young,NY,USA,Medium,New Customer
+787,Allison Strethill,M,52,Senior,NY,USA,High,Regular Customer
+788,Sher Barstow,M,59,Senior,Berlin,Germany,Medium,New Customer
+789,Papagena Darridon,F,38,Senior,Seoul,South Korea,High,VIP Customer
+790,Dari Gowthrop,M,54,Senior,NY,USA,Medium,Regular Customer
+791,Aksel Lothean,M,70,Senior,Mumbai,India,High,New Customer
+792,Orella Bakewell,M,41,Senior,Berlin,Germany,Medium,New Customer
+793,Arman Bussetti,M,24,Young,Berlin,Germany,Low,New Customer
+794,Averil Creasy,M,68,Senior,Delhi,India,Medium,Regular Customer
+795,Shannon Foy,F,54,Senior,Toronto,Canada,High,VIP Customer
+796,Cristina Boards,M,64,Senior,Los Angeles,USA,High,New Customer
+797,Wilie Spring,M,36,Senior,Mumbai,India,High,Regular Customer
+798,Bucky Slipper,M,41,Senior,Delhi,India,High,New Customer
+799,Marcy Trout,F,53,Senior,Seoul,South Korea,High,New Customer
+800,Zorah McLevie,F,38,Senior,NY,USA,Medium,New Customer
+801,Xever Chattington,F,36,Senior,SGP,Singapore,High,New Customer
+802,Francis Wakeham,M,54,Senior,NY,USA,High,New Customer
+803,Daryl Keady,F,65,Senior,Bangalore,India,High,New Customer
+804,Gar Matyas,M,61,Senior,Bangalore,India,Medium,VIP Customer
+805,Jennine Cutsforth,M,57,Senior,Toronto,Canada,High,VIP Customer
+806,Odessa McMurray,M,21,Young,Seoul,South Korea,Medium,New Customer
+807,Karylin Yuill,M,53,Senior,Seoul,South Korea,High,Regular Customer
+808,Dannel Deinert,M,65,Senior,Los Angeles,USA,Medium,Regular Customer
+809,Garrek Beever,M,56,Senior,Mumbai,India,Medium,Regular Customer
+810,Norby Schimke,F,25,Young,Los Angeles,USA,Medium,New Customer
+811,Debera Chittenden,F,51,Senior,Seoul,South Korea,High,New Customer
+812,Harold McAuliffe,M,53,Senior,Los Angeles,USA,Medium,VIP Customer
+813,Hercule Kraut,F,18,Young,Delhi,India,Medium,New Customer
+814,Timothy de Cullip,F,42,Senior,Bangalore,India,High,VIP Customer
+815,Jorry Trangmar,M,42,Senior,Berlin,Germany,High,New Customer
+816,Giacobo Mereweather,F,48,Senior,Los Angeles,USA,Medium,New Customer
+817,Ronalda Peert,F,47,Senior,Delhi,India,Medium,New Customer
+818,Giraud Kapelhof,F,43,Senior,NY,USA,High,Regular Customer
+819,Catherina Di Bartolomeo,F,59,Senior,Berlin,Germany,Medium,Regular Customer
+820,Melessa Wharmby,F,62,Senior,SGP,Singapore,High,Regular Customer
+821,Tad Oakeshott,F,65,Senior,Bangalore,India,High,VIP Customer
+822,Griselda Chappell,M,46,Senior,Mumbai,India,Medium,New Customer
+823,Kaylyn Pendrick,F,29,Young,NY,USA,High,Regular Customer
+824,Antonio Mercey,F,60,Senior,Seoul,South Korea,High,New Customer
+825,Randie Borrell,M,41,Senior,Los Angeles,USA,Medium,Regular Customer
+826,Audrey Marfe,M,58,Senior,Mumbai,India,High,Regular Customer
+827,Brennen Curmi,M,50,Senior,Seoul,South Korea,High,Regular Customer
+828,Eydie Pibworth,F,41,Senior,Mumbai,India,Medium,New Customer
+829,Joline Glason,M,28,Young,Delhi,India,High,New Customer
+830,Carey Izhak,F,18,Young,Mumbai,India,Low,New Customer
+831,Avrom McNeil,F,49,Senior,Mumbai,India,High,New Customer
+832,Kore Grima,M,38,Senior,Berlin,Germany,High,VIP Customer
+833,Talbert Rylands,M,50,Senior,Seoul,South Korea,Medium,New Customer
+834,Timmie Dudny,M,21,Young,NY,USA,Medium,New Customer
+835,Gayla D'Ambrosio,M,19,Young,SGP,Singapore,Low,New Customer
+836,Brady Giggie,M,53,Senior,Berlin,Germany,Medium,Regular Customer
+837,Charita Farlamb,F,66,Senior,Mumbai,India,Medium,New Customer
+838,Jandy Clixby,F,47,Senior,Los Angeles,USA,High,Regular Customer
+839,Erena Mattersley,F,32,Senior,Berlin,Germany,High,New Customer
+840,Lorettalorna Lesaunier,M,69,Senior,SGP,Singapore,Medium,Regular Customer
+841,Vonni Pentycost,M,30,Young,SGP,Singapore,High,New Customer
+842,Evelyn Durand,M,30,Young,NY,USA,Medium,VIP Customer
+843,Beltran Bareford,M,18,Young,Berlin,Germany,Medium,New Customer
+844,Bartholomeo Gerardi,M,48,Senior,Delhi,India,High,VIP Customer
+845,Mortie Ferryn,M,29,Young,Toronto,Canada,High,New Customer
+846,Cornell Bauduin,M,60,Senior,NY,USA,Medium,New Customer
+847,Erinn Annell,F,58,Senior,Los Angeles,USA,Medium,New Customer
+848,Kimball Dood,M,62,Senior,Seoul,South Korea,Medium,Regular Customer
+849,Marwin Druhan,M,68,Senior,Los Angeles,USA,Medium,New Customer
+850,Mohandis Sproson,F,60,Senior,Delhi,India,High,Regular Customer
+851,Alisa Downgate,F,67,Senior,Seoul,South Korea,Medium,VIP Customer
+852,Coop Ebbotts,F,65,Senior,NY,USA,Medium,Regular Customer
+853,Ardeen McClintock,F,40,Senior,Los Angeles,USA,Medium,New Customer
+854,Catlee Riseam,F,53,Senior,Berlin,Germany,Medium,VIP Customer
+855,Odey Knappett,M,56,Senior,Seoul,South Korea,Medium,Regular Customer
+856,Tomkin Nevinson,M,63,Senior,SGP,Singapore,Medium,Regular Customer
+857,Peyter Shearwood,F,47,Senior,Mumbai,India,Medium,Regular Customer
+858,Mildred Chadburn,F,69,Senior,SGP,Singapore,High,New Customer
+859,Haily McShee,M,47,Senior,Delhi,India,High,New Customer
+860,Burtie Price,M,65,Senior,Seoul,South Korea,High,VIP Customer
+861,Francesco Pringer,F,68,Senior,Delhi,India,Medium,New Customer
+862,Gus Campione,F,36,Senior,Toronto,Canada,High,Regular Customer
+863,Irita MacTurlough,F,29,Young,Seoul,South Korea,High,Regular Customer
+864,Nanci Brehaut,F,70,Senior,NY,USA,High,Regular Customer
+865,Olly Paice,M,52,Senior,Bangalore,India,High,New Customer
+866,Rakel Durdan,F,19,Young,Berlin,Germany,Medium,New Customer
+867,Leonore Backhouse,M,62,Senior,Mumbai,India,Medium,New Customer
+868,Nichole De Domenici,F,60,Senior,NY,USA,High,Regular Customer
+869,Tristan Crosfield,F,26,Young,Berlin,Germany,High,New Customer
+870,Delora Vokes,F,30,Young,Berlin,Germany,Medium,Regular Customer
+871,Mei Pealing,F,70,Senior,Berlin,Germany,Medium,VIP Customer
+872,Jany Galego,F,27,Young,Mumbai,India,High,VIP Customer
+873,Tammie De Gowe,F,36,Senior,Los Angeles,USA,Medium,VIP Customer
+874,Carry Tolossi,F,36,Senior,Mumbai,India,High,New Customer
+875,Sharyl Gilliard,M,68,Senior,Berlin,Germany,Medium,Regular Customer
+876,Susie Ashwell,M,58,Senior,Bangalore,India,High,New Customer
+877,Tabby Medlen,M,49,Senior,NY,USA,Medium,New Customer
+878,Celinda Senechell,M,55,Senior,NY,USA,Medium,VIP Customer
+879,Electra Santo,F,66,Senior,Los Angeles,USA,High,VIP Customer
+880,Erskine Mac Geaney,M,27,Young,Berlin,Germany,High,Regular Customer
+881,Gusti Ansett,M,52,Senior,Los Angeles,USA,Medium,Regular Customer
+882,Cordi Scimoni,F,57,Senior,SGP,Singapore,Medium,New Customer
+883,Thatcher Reaney,F,52,Senior,Los Angeles,USA,High,New Customer
+884,James Simonel,M,33,Senior,NY,USA,Medium,New Customer
+885,Kyle Meekins,M,35,Senior,Bangalore,India,Medium,New Customer
+886,Henrietta Antonomolii,F,27,Young,Delhi,India,High,New Customer
+887,Orella Buller,M,57,Senior,SGP,Singapore,High,New Customer
+888,Luz Keats,M,36,Senior,Mumbai,India,Medium,New Customer
+889,Bernette Morde,F,56,Senior,SGP,Singapore,Medium,New Customer
+890,Violetta Butchart,F,29,Young,Bangalore,India,Medium,New Customer
+891,Cordy Sandon,F,19,Young,Toronto,Canada,Medium,New Customer
+892,Candis Probet,M,62,Senior,NY,USA,Medium,Regular Customer
+893,Camille Gillard,F,62,Senior,Los Angeles,USA,High,New Customer
+894,Angus Oldis,M,21,Young,Mumbai,India,Medium,New Customer
+895,Devland Morin,M,42,Senior,Bangalore,India,Medium,New Customer
+896,Flor Weaben,F,39,Senior,Bangalore,India,Medium,Regular Customer
+897,Lars Jancey,M,40,Senior,NY,USA,Medium,Regular Customer
+898,Emmie Kosiada,M,32,Senior,Bangalore,India,Medium,New Customer
+899,Roley Regelous,M,45,Senior,Los Angeles,USA,Medium,VIP Customer
+900,Fiorenze Rolfini,M,19,Young,NY,USA,Low,New Customer
+901,Mordecai Sherebrooke,F,44,Senior,Los Angeles,USA,Medium,New Customer
+902,Morgen Collinge,M,52,Senior,Los Angeles,USA,Medium,New Customer
+903,Fitz Pedler,F,41,Senior,NY,USA,High,VIP Customer
+904,Royal Cansdill,M,40,Senior,Mumbai,India,High,Regular Customer
+905,Cher Prickett,M,34,Senior,Toronto,Canada,High,New Customer
+906,Chelsey Poleye,M,49,Senior,Berlin,Germany,Medium,VIP Customer
+907,Tessy Bedinn,F,23,Young,NY,USA,Low,New Customer
+908,Ginelle Balassa,M,53,Senior,Berlin,Germany,High,VIP Customer
+909,Rudolfo Care,F,45,Senior,Mumbai,India,High,Regular Customer
+910,Stace Rowthorn,F,26,Young,Los Angeles,USA,Medium,Regular Customer
+911,Ephrem Servis,F,24,Young,Bangalore,India,Medium,New Customer
+912,Doe Malpas,F,24,Young,SGP,Singapore,Low,New Customer
+913,Clementina Aylott,F,67,Senior,NY,USA,High,Regular Customer
+914,Biddie Axtonne,M,65,Senior,Berlin,Germany,Medium,Regular Customer
+915,Consolata Spreckley,M,33,Senior,SGP,Singapore,High,New Customer
+916,Clare McCrorie,F,51,Senior,Toronto,Canada,Medium,Regular Customer
+917,Shamus St Louis,M,64,Senior,NY,USA,Medium,New Customer
+918,Vlad Edwards,F,18,Young,Delhi,India,Low,New Customer
+919,Helaine Grindley,M,24,Young,Toronto,Canada,Low,New Customer
+920,Kareem Maffucci,M,36,Senior,Seoul,South Korea,High,New Customer
+921,Ximenez Forman,M,68,Senior,Delhi,India,Medium,VIP Customer
+922,Carce Jaquin,F,63,Senior,Mumbai,India,High,New Customer
+923,Roselia Clemente,M,53,Senior,Berlin,Germany,Medium,New Customer
+924,Hamil Martygin,M,39,Senior,SGP,Singapore,Medium,New Customer
+925,Luciano Llewellin,M,70,Senior,Bangalore,India,High,VIP Customer
+926,Marsiella Machent,M,46,Senior,Delhi,India,High,Regular Customer
+927,Nell Otridge,F,58,Senior,SGP,Singapore,High,VIP Customer
+928,Fred Ottiwill,F,48,Senior,SGP,Singapore,High,New Customer
+929,Konstantin Glendza,F,66,Senior,Mumbai,India,High,Regular Customer
+930,Lucila Millimoe,F,40,Senior,Bangalore,India,High,VIP Customer
+931,Philippe Schonfelder,F,38,Senior,Bangalore,India,High,New Customer
+932,Lani Inkpen,M,32,Senior,Delhi,India,High,New Customer
+933,Selia Sissons,M,37,Senior,Seoul,South Korea,High,New Customer
+934,Ricky Mounfield,F,21,Young,Delhi,India,Medium,New Customer
+935,Gerhard Willishire,M,37,Senior,SGP,Singapore,High,New Customer
+936,Staffard Hurche,M,30,Young,Bangalore,India,High,VIP Customer
+937,Ellissa Archdeacon,F,55,Senior,Mumbai,India,Medium,New Customer
+938,Anthia Spark,F,55,Senior,NY,USA,High,VIP Customer
+939,Channa Francioli,F,57,Senior,SGP,Singapore,Medium,New Customer
+940,Giorgia Capitano,M,68,Senior,SGP,Singapore,Medium,Regular Customer
+941,Trevor Elmar,M,40,Senior,Mumbai,India,Medium,New Customer
+942,Shayne Noonan,F,61,Senior,SGP,Singapore,High,New Customer
+943,Flossi Killingbeck,F,30,Young,NY,USA,High,VIP Customer
+944,Crosby Charnick,M,38,Senior,Mumbai,India,High,VIP Customer
+945,Sloane Vannuccinii,M,31,Senior,NY,USA,Medium,New Customer
+946,Nadine Kester,F,65,Senior,Seoul,South Korea,Medium,New Customer
+947,Cathy Lorkin,F,41,Senior,Los Angeles,USA,Medium,Regular Customer
+948,Lucie Stelfox,F,27,Young,SGP,Singapore,High,New Customer
+949,Ethan O'Flynn,M,57,Senior,Bangalore,India,Medium,New Customer
+950,Hertha Concannon,M,50,Senior,Seoul,South Korea,High,VIP Customer
+951,Letitia Udell,F,60,Senior,Berlin,Germany,High,New Customer
+952,Gil Grishkov,M,70,Senior,Delhi,India,Medium,VIP Customer
+953,Sylas Purtell,M,21,Young,Los Angeles,USA,Low,New Customer
+954,Colan Schoenleiter,F,64,Senior,Mumbai,India,High,New Customer
+955,Alanson Firbank,F,57,Senior,SGP,Singapore,Medium,VIP Customer
+956,Marve Volage,M,28,Young,Seoul,South Korea,High,New Customer
+957,Lishe Currao,M,49,Senior,Delhi,India,Medium,New Customer
+958,Hyacinthie McMurty,F,32,Senior,Los Angeles,USA,Medium,VIP Customer
+959,Rafaela Father,M,19,Young,Los Angeles,USA,Medium,New Customer
+960,Brnaby Le Breton De La Vieuville,M,29,Young,Seoul,South Korea,High,New Customer
+961,Lucilia Hembry,M,43,Senior,Toronto,Canada,High,Regular Customer
+962,Ardeen Dungee,F,33,Senior,Delhi,India,Medium,New Customer
+963,Errick Rubinfajn,F,22,Young,SGP,Singapore,Low,New Customer
+964,Efrem McQuorkell,M,35,Senior,NY,USA,High,New Customer
+965,Cord Blayd,F,37,Senior,Los Angeles,USA,Medium,Regular Customer
+966,Amalia McFade,M,22,Young,SGP,Singapore,Low,New Customer
+967,Marcie Eich,F,18,Young,Los Angeles,USA,Low,New Customer
+968,Belicia Rugge,F,23,Young,Bangalore,India,Medium,New Customer
+969,Kin Pannaman,F,68,Senior,Berlin,Germany,Medium,New Customer
+970,Sabina Ackland,F,63,Senior,Berlin,Germany,Medium,Regular Customer
+971,Leeanne Tiler,M,49,Senior,Seoul,South Korea,Medium,New Customer
+972,Nara Frowen,M,24,Young,Los Angeles,USA,Low,New Customer
+973,Darin Porcher,M,31,Senior,Toronto,Canada,High,VIP Customer
+974,Lanae Leggett,M,28,Young,Delhi,India,High,New Customer
+975,Collete Pevsner,F,57,Senior,SGP,Singapore,Medium,Regular Customer
+976,Monique Woollard,F,28,Young,Seoul,South Korea,Medium,New Customer
+977,Alva Statersfield,M,34,Senior,Seoul,South Korea,High,Regular Customer
+978,Dani Forder,F,21,Young,Seoul,South Korea,Medium,New Customer
+979,Avie Keitley,M,66,Senior,Bangalore,India,High,Regular Customer
+980,Lynnet Autry,M,29,Young,Delhi,India,Medium,VIP Customer
+981,Dorene Abrahamsen,F,66,Senior,SGP,Singapore,Medium,New Customer
+982,Frannie Terrington,F,42,Senior,Seoul,South Korea,Medium,New Customer
+983,Lewes Trusse,F,29,Young,Los Angeles,USA,High,Regular Customer
+984,Lettie Gilliatt,M,51,Senior,Delhi,India,Medium,Regular Customer
+985,Orion MacCollom,F,53,Senior,Los Angeles,USA,Medium,New Customer
+986,Seymour Gomer,F,52,Senior,SGP,Singapore,Medium,Regular Customer
+987,Eyde Yeldham,F,37,Senior,NY,USA,Medium,Regular Customer
+988,Hakim Naisbitt,M,43,Senior,Los Angeles,USA,Medium,New Customer
+989,Ros Durnan,M,21,Young,SGP,Singapore,Low,New Customer
+990,Angelika Stappard,M,26,Young,Berlin,Germany,High,Regular Customer
+991,Lulu Gorusso,M,18,Young,Berlin,Germany,Low,New Customer
+992,Delano Tilzey,M,66,Senior,Bangalore,India,High,New Customer
+993,Tabby Monier,F,39,Senior,Bangalore,India,Medium,New Customer
+994,Desiri Pitkeathley,M,61,Senior,Delhi,India,High,Regular Customer
+995,Iormina Helder,F,48,Senior,Seoul,South Korea,High,New Customer
+996,Opalina Canaan,M,27,Young,Toronto,Canada,Medium,Regular Customer
+997,Leon Fesby,M,39,Senior,Berlin,Germany,Medium,VIP Customer
+998,Martie Vallack,M,52,Senior,Los Angeles,USA,High,New Customer
+999,Emerson Olufsen,F,68,Senior,Toronto,Canada,High,New Customer
+1000,Rowena Duesbury,F,18,Young,Mumbai,India,Medium,New Customer
+1001,Renaldo Gent,F,30,Young,Berlin,Germany,High,New Customer
+1002,Caleb Bishopp,F,59,Senior,NY,USA,Medium,New Customer
+1003,Pippy Starte,F,29,Young,NY,USA,Medium,Regular Customer
+1004,Rhonda Coady,F,45,Senior,Delhi,India,High,Regular Customer
+1005,Morganne Elsmor,F,25,Young,Seoul,South Korea,Medium,Regular Customer
+1006,Link Copo,F,64,Senior,Los Angeles,USA,Medium,VIP Customer
+1007,Leonardo O'Hagirtie,F,44,Senior,Seoul,South Korea,Medium,Regular Customer
+1008,Rebeca Gaitone,F,51,Senior,Bangalore,India,Medium,New Customer
+1009,Ailis Saggs,M,41,Senior,Berlin,Germany,Medium,New Customer
+1010,Emylee Traves,M,69,Senior,SGP,Singapore,Medium,New Customer
+1011,Clem Longstaff,M,54,Senior,Bangalore,India,High,VIP Customer
+1012,Natty Birdseye,F,19,Young,Seoul,South Korea,Medium,New Customer
+1013,Erhart Cawthorn,M,43,Senior,NY,USA,Medium,VIP Customer
+1014,Hanny Clover,M,52,Senior,Seoul,South Korea,High,New Customer
+1015,Jacquette Jaquemar,F,49,Senior,Berlin,Germany,High,New Customer
+1016,Athena Seleway,F,37,Senior,Bangalore,India,Medium,Regular Customer
+1017,Sephira Kite,M,52,Senior,Seoul,South Korea,High,New Customer
+1018,Alain De La Cote,F,63,Senior,Delhi,India,Medium,VIP Customer
+1019,Garald Grene,M,28,Young,Mumbai,India,Medium,Regular Customer
+1020,Bail Marner,M,57,Senior,SGP,Singapore,Medium,VIP Customer
+1021,Benedikta Viste,F,63,Senior,Toronto,Canada,High,New Customer
+1022,Ado Kerley,M,62,Senior,Delhi,India,Medium,Regular Customer
+1023,Kiley Blackboro,M,45,Senior,Los Angeles,USA,High,New Customer
+1024,Vanda Haborn,F,23,Young,Seoul,South Korea,Low,New Customer
+1025,Bette-ann Slessar,M,33,Senior,Berlin,Germany,Medium,Regular Customer
+1026,Kenny Blainey,M,38,Senior,SGP,Singapore,Medium,VIP Customer
+1027,Eli Tonks,M,49,Senior,Berlin,Germany,High,New Customer
+1028,Mildred Reames,M,56,Senior,Toronto,Canada,Medium,Regular Customer
+1029,Jenelle Coddington,F,48,Senior,Delhi,India,High,New Customer
+1030,Mic Peris,M,66,Senior,Mumbai,India,Medium,New Customer
+1031,Leonardo Guinane,M,69,Senior,Berlin,Germany,High,New Customer
+1032,Robby Rosenfield,M,30,Young,Seoul,South Korea,High,VIP Customer
+1033,Inessa Fearnehough,M,62,Senior,Berlin,Germany,Medium,New Customer
+1034,Mathilde Collings,M,45,Senior,NY,USA,Medium,Regular Customer
+1035,Kaia Frayn,M,32,Senior,Los Angeles,USA,High,New Customer
+1036,Gris Gopsell,M,57,Senior,Toronto,Canada,High,New Customer
+1037,Alys Slavin,M,34,Senior,SGP,Singapore,High,Regular Customer
+1038,Georgianna Matissoff,F,60,Senior,Seoul,South Korea,High,New Customer
+1039,Tracie Haselwood,F,21,Young,Toronto,Canada,Low,New Customer
+1040,Lewie Borleace,M,54,Senior,Toronto,Canada,Medium,New Customer
+1041,Camala Major,M,41,Senior,SGP,Singapore,Medium,New Customer
+1042,Rod Hinners,M,42,Senior,Toronto,Canada,Medium,Regular Customer
+1043,Brock Penhallurick,F,54,Senior,Berlin,Germany,Medium,New Customer
+1044,Niki Cisneros,F,56,Senior,Bangalore,India,Medium,New Customer
+1045,Salomo Jevons,F,57,Senior,Los Angeles,USA,High,Regular Customer
+1046,Robina Pozer,M,19,Young,Berlin,Germany,Low,New Customer
+1047,Mort Furney,M,55,Senior,Bangalore,India,Medium,New Customer
+1048,Rosabel Renahan,F,60,Senior,Bangalore,India,Medium,VIP Customer
+1049,Gilbertine Aire,F,57,Senior,NY,USA,High,VIP Customer
+1050,Orsola Haughian,M,62,Senior,Toronto,Canada,High,New Customer
+1051,Coralyn Arnley,F,63,Senior,Los Angeles,USA,Medium,VIP Customer
+1052,Cristy Storch,M,56,Senior,Toronto,Canada,Medium,New Customer
+1053,Dede Backman,F,39,Senior,Mumbai,India,High,VIP Customer
+1054,Myra Dwelly,F,53,Senior,Mumbai,India,Medium,New Customer
+1055,Jeno Templeman,F,65,Senior,Berlin,Germany,Medium,VIP Customer
+1056,Lorenza Pentecust,F,59,Senior,SGP,Singapore,High,New Customer
+1057,Allsun Eringey,M,32,Senior,Berlin,Germany,High,New Customer
+1058,Daryl Bumpas,F,69,Senior,Seoul,South Korea,Medium,New Customer
+1059,Franky Sherbrooke,M,18,Young,Seoul,South Korea,Medium,New Customer
+1060,Willette Abate,F,25,Young,Seoul,South Korea,High,New Customer
+1061,William Crosser,M,67,Senior,Delhi,India,Medium,New Customer
+1062,Noak Cotes,M,59,Senior,Delhi,India,High,Regular Customer
+1063,Ari Valentin,M,64,Senior,Delhi,India,Medium,New Customer
+1064,Agnella Charker,F,19,Young,Bangalore,India,Medium,New Customer
+1065,Tadio Pittaway,M,44,Senior,SGP,Singapore,High,Regular Customer
+1066,Gaspar Harmar,M,20,Young,SGP,Singapore,Medium,New Customer
+1067,Nert Khomin,M,29,Young,Mumbai,India,Medium,New Customer
+1068,Wald Naulty,F,62,Senior,Seoul,South Korea,High,VIP Customer
+1069,Townsend Grayley,M,66,Senior,NY,USA,Medium,VIP Customer
+1070,Denny Mayworth,M,29,Young,SGP,Singapore,Medium,New Customer
+1071,Ingrim Michal,M,39,Senior,Mumbai,India,Medium,New Customer
+1072,Milena Bodicum,M,18,Young,Berlin,Germany,Medium,New Customer
+1073,Judd Spoerl,M,55,Senior,NY,USA,High,New Customer
+1074,Gaby Pullin,M,69,Senior,Berlin,Germany,Medium,VIP Customer
+1075,Gypsy Polycote,F,48,Senior,SGP,Singapore,High,New Customer
+1076,Leonerd Bastistini,F,57,Senior,Berlin,Germany,Medium,New Customer
+1077,Gabbie Pendrid,F,69,Senior,Toronto,Canada,Medium,Regular Customer
+1078,Tanya Piggins,F,33,Senior,Los Angeles,USA,Medium,VIP Customer
+1079,Stanfield Germon,M,45,Senior,SGP,Singapore,High,Regular Customer
+1080,Lurlene Tomlinson,F,64,Senior,Toronto,Canada,Medium,VIP Customer
+1081,Park Ivanchov,M,18,Young,Los Angeles,USA,Low,New Customer
+1082,Miriam Robers,M,22,Young,Mumbai,India,Medium,New Customer
+1083,Shandy Fardon,F,45,Senior,SGP,Singapore,High,New Customer
+1084,Mortie Seligson,F,24,Young,NY,USA,Medium,New Customer
+1085,Morna Mocquer,F,58,Senior,Seoul,South Korea,Medium,New Customer
+1086,Tandy Harbottle,M,32,Senior,Bangalore,India,High,VIP Customer
+1087,Ronnie Barrell,M,69,Senior,SGP,Singapore,High,New Customer
+1088,Norah Hundal,F,59,Senior,Delhi,India,High,New Customer
+1089,Colver Logesdale,M,22,Young,Seoul,South Korea,Low,New Customer
+1090,Benton Van den Bosch,F,49,Senior,SGP,Singapore,Medium,New Customer
+1091,Davie Noble,F,25,Young,Bangalore,India,High,New Customer
+1092,Bancroft Bonellie,M,38,Senior,Delhi,India,Medium,Regular Customer
+1093,Jeremias Wehnerr,M,31,Senior,NY,USA,High,VIP Customer
+1094,Krista Claus,M,29,Young,Delhi,India,High,VIP Customer
+1095,Patty Holwell,M,36,Senior,SGP,Singapore,Medium,New Customer
+1096,Emmie Van Der Weedenburg,F,24,Young,SGP,Singapore,Medium,New Customer
+1097,Peter Joynt,M,40,Senior,Toronto,Canada,High,New Customer
+1098,Pattie Hakes,F,29,Young,Mumbai,India,Medium,New Customer
+1099,Maighdiln Lourenco,M,63,Senior,Los Angeles,USA,Medium,VIP Customer

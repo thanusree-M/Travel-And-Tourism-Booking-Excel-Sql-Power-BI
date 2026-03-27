@@ -1,0 +1,1001 @@
+﻿Destination_ID,Destination_City,Destination_Country,Region,Tourism_Type,Average_Cost,Rating,Climate_Type
+DES01,Dubai,UAE,Middle East,Luxury,20000,4.5,Desert
+DES02,TKY,Japan,Asia,Cultural,25000,4.9,Humid Subtropical
+DES03,TKY,Japan,Asia,Cultural,25000,4.7,Humid Subtropical
+DES04,Bali,Indonesia,Asia,Beach,15000,4.9,Tropical
+DES05,TKY,Japan,Asia,Cultural,25000,4.8,Humid Subtropical
+DES06,Istanbul,Turkey,Europe,Cultural,20000,4.3,Mediterranean
+DES07,Barcelona,Spain,Europe,Beach & Cultural,21000,4.3,Mediterranean
+DES08,TKY,Japan,Asia,Cultural,25000,4.5,Humid Subtropical
+DES09,ZRH,Switzerland,Europe,Cultural,24000,4.4,Continental
+DES10,London,UK,Europe,Cultural,23000,4.6,Temperate
+DES11,Bali,Indonesia,Asia,Beach,15000,4.7,Tropical
+DES12,Dubai,UAE,Middle East,Luxury,20000,4.1,Desert
+DES13,ZRH,Switzerland,Europe,Cultural,24000,4.2,Continental
+DES14,TKY,Japan,Asia,Cultural,25000,4.8,Humid Subtropical
+DES15,TKY,Japan,Asia,Cultural,25000,4.8,Humid Subtropical
+DES16,Bali,Indonesia,Asia,Beach,15000,4.5,Tropical
+DES17,Istanbul,Turkey,Europe,Cultural,20000,4.5,Mediterranean
+DES18,Paris,France,Europe,Cultural,22000,4.5,Temperate
+DES19,TKY,Japan,Asia,Cultural,25000,4.7,Humid Subtropical
+DES20,ZRH,Switzerland,Europe,Cultural,24000,4.4,Continental
+DES21,Sydney,Australia,Australia,Adventure,24000,4.5,Temperate
+DES22,Bali,Indonesia,Asia,Beach,15000,4.8,Tropical
+DES23,London,UK,Europe,Cultural,23000,4.6,Temperate
+DES24,ZRH,Switzerland,Europe,Cultural,24000,4.2,Continental
+DES25,Bali,Indonesia,Asia,Beach,15000,4.3,Tropical
+DES26,ZRH,Switzerland,Europe,Cultural,24000,4.5,Continental
+DES27,Sydney,Australia,Australia,Adventure,24000,4.8,Temperate
+DES28,ZRH,Switzerland,Europe,Cultural,24000,4.5,Continental
+DES29,TKY,Japan,Asia,Cultural,25000,4.4,Humid Subtropical
+DES30,Dubai,UAE,Middle East,Luxury,20000,4.6,Desert
+DES31,TKY,Japan,Asia,Cultural,25000,4.6,Humid Subtropical
+DES32,Sydney,Australia,Australia,Adventure,24000,4.6,Temperate
+DES33,ZRH,Switzerland,Europe,Cultural,24000,4.5,Continental
+DES34,TKY,Japan,Asia,Cultural,25000,4.6,Humid Subtropical
+DES35,Paris,France,Europe,Cultural,22000,4.8,Temperate
+DES36,Paris,France,Europe,Cultural,22000,4.7,Temperate
+DES37,Istanbul,Turkey,Europe,Cultural,20000,4.5,Mediterranean
+DES38,Sydney,Australia,Australia,Adventure,24000,4.5,Temperate
+DES39,Istanbul,Turkey,Europe,Cultural,20000,4.2,Mediterranean
+DES40,TKY,Japan,Asia,Cultural,25000,4.7,Humid Subtropical
+DES41,Barcelona,Spain,Europe,Beach & Cultural,21000,4.1,Mediterranean
+DES42,TKY,Japan,Asia,Cultural,25000,4.7,Humid Subtropical
+DES43,Paris,France,Europe,Cultural,22000,4.3,Temperate
+DES44,Bali,Indonesia,Asia,Beach,15000,4.7,Tropical
+DES45,London,UK,Europe,Cultural,23000,4.4,Temperate
+DES46,Bali,Indonesia,Asia,Beach,15000,4.4,Tropical
+DES47,Barcelona,Spain,Europe,Beach & Cultural,21000,4.5,Mediterranean
+DES48,London,UK,Europe,Cultural,23000,4.4,Temperate
+DES49,Dubai,UAE,Middle East,Luxury,20000,4.2,Desert
+DES50,ZRH,Switzerland,Europe,Cultural,24000,4.5,Continental
+DES51,Paris,France,Europe,Cultural,22000,4.7,Temperate
+DES52,Paris,France,Europe,Cultural,22000,4.4,Temperate
+DES53,TKY,Japan,Asia,Cultural,25000,4.7,Humid Subtropical
+DES54,London,UK,Europe,Cultural,23000,4.6,Temperate
+DES55,Sydney,Australia,Australia,Adventure,24000,4.6,Temperate
+DES56,Bali,Indonesia,Asia,Beach,15000,4.3,Tropical
+DES57,Barcelona,Spain,Europe,Beach & Cultural,21000,4.3,Mediterranean
+DES58,Bali,Indonesia,Asia,Beach,15000,4.8,Tropical
+DES59,TKY,Japan,Asia,Cultural,25000,4.9,Humid Subtropical
+DES60,Bali,Indonesia,Asia,Beach,15000,4.7,Tropical
+DES61,London,UK,Europe,Cultural,23000,4.4,Temperate
+DES62,Dubai,UAE,Middle East,Luxury,20000,4.2,Desert
+DES63,Dubai,UAE,Middle East,Luxury,20000,4.5,Desert
+DES64,Istanbul,Turkey,Europe,Cultural,20000,4.2,Mediterranean
+DES65,Sydney,Australia,Australia,Adventure,24000,4.5,Temperate
+DES66,Sydney,Australia,Australia,Adventure,24000,4.5,Temperate
+DES67,Istanbul,Turkey,Europe,Cultural,20000,4.1,Mediterranean
+DES68,Bali,Indonesia,Asia,Beach,15000,4.7,Tropical
+DES69,ZRH,Switzerland,Europe,Cultural,24000,4.3,Continental
+DES70,Dubai,UAE,Middle East,Luxury,20000,4.4,Desert
+DES71,ZRH,Switzerland,Europe,Cultural,24000,4.5,Continental
+DES72,TKY,Japan,Asia,Cultural,25000,4.9,Humid Subtropical
+DES73,TKY,Japan,Asia,Cultural,25000,4.5,Humid Subtropical
+DES74,TKY,Japan,Asia,Cultural,25000,4.8,Humid Subtropical
+DES75,Bali,Indonesia,Asia,Beach,15000,4.5,Tropical
+DES76,Bali,Indonesia,Asia,Beach,15000,4.4,Tropical
+DES77,Barcelona,Spain,Europe,Beach & Cultural,21000,4.3,Mediterranean
+DES78,Istanbul,Turkey,Europe,Cultural,20000,4,Mediterranean
+DES79,Dubai,UAE,Middle East,Luxury,20000,4.2,Desert
+DES80,Sydney,Australia,Australia,Adventure,24000,4.7,Temperate
+DES81,Barcelona,Spain,Europe,Beach & Cultural,21000,4.1,Mediterranean
+DES82,TKY,Japan,Asia,Cultural,25000,4.6,Humid Subtropical
+DES83,Barcelona,Spain,Europe,Beach & Cultural,21000,4,Mediterranean
+DES84,Barcelona,Spain,Europe,Beach & Cultural,21000,4.4,Mediterranean
+DES85,Barcelona,Spain,Europe,Beach & Cultural,21000,4.1,Mediterranean
+DES86,Dubai,UAE,Middle East,Luxury,20000,4.6,Desert
+DES87,Paris,France,Europe,Cultural,22000,4.2,Temperate
+DES88,Bali,Indonesia,Asia,Beach,15000,4.8,Tropical
+DES89,Paris,France,Europe,Cultural,22000,4.4,Temperate
+DES90,ZRH,Switzerland,Europe,Cultural,24000,4.5,Continental
+DES91,Paris,France,Europe,Cultural,22000,4.3,Temperate
+DES92,Istanbul,Turkey,Europe,Cultural,20000,4.4,Mediterranean
+DES93,Paris,France,Europe,Cultural,22000,4.5,Temperate
+DES94,TKY,Japan,Asia,Cultural,25000,4.5,Humid Subtropical
+DES95,Paris,France,Europe,Cultural,22000,4.7,Temperate
+DES96,Dubai,UAE,Middle East,Luxury,20000,4.6,Desert
+DES97,Sydney,Australia,Australia,Adventure,24000,4.5,Temperate
+DES98,Istanbul,Turkey,Europe,Cultural,20000,4.4,Mediterranean
+DES99,Dubai,UAE,Middle East,Luxury,20000,4.4,Desert
+DES100,Bali,Indonesia,Asia,Beach,15000,4.4,Tropical
+DES101,Barcelona,Spain,Europe,Beach & Cultural,21000,4.5,Mediterranean
+DES102,Bali,Indonesia,Asia,Beach,15000,4.7,Tropical
+DES103,Sydney,Australia,Australia,Adventure,24000,4.4,Temperate
+DES104,TKY,Japan,Asia,Cultural,25000,4.6,Humid Subtropical
+DES105,ZRH,Switzerland,Europe,Cultural,24000,4.4,Continental
+DES106,ZRH,Switzerland,Europe,Cultural,24000,4.4,Continental
+DES107,ZRH,Switzerland,Europe,Cultural,24000,4.5,Continental
+DES108,Dubai,UAE,Middle East,Luxury,20000,4.5,Desert
+DES109,London,UK,Europe,Cultural,23000,4.5,Temperate
+DES110,Paris,France,Europe,Cultural,22000,4.7,Temperate
+DES111,Paris,France,Europe,Cultural,22000,4.6,Temperate
+DES112,London,UK,Europe,Cultural,23000,4.5,Temperate
+DES113,Sydney,Australia,Australia,Adventure,24000,4.4,Temperate
+DES114,Sydney,Australia,Australia,Adventure,24000,4.6,Temperate
+DES115,London,UK,Europe,Cultural,23000,4.8,Temperate
+DES116,Sydney,Australia,Australia,Adventure,24000,4.7,Temperate
+DES117,TKY,Japan,Asia,Cultural,25000,4.6,Humid Subtropical
+DES118,Paris,France,Europe,Cultural,22000,4.7,Temperate
+DES119,London,UK,Europe,Cultural,23000,4.6,Temperate
+DES120,ZRH,Switzerland,Europe,Cultural,24000,4.7,Continental
+DES121,TKY,Japan,Asia,Cultural,25000,4.8,Humid Subtropical
+DES122,ZRH,Switzerland,Europe,Cultural,24000,4.6,Continental
+DES123,Bali,Indonesia,Asia,Beach,15000,4.4,Tropical
+DES124,ZRH,Switzerland,Europe,Cultural,24000,4.6,Continental
+DES125,Sydney,Australia,Australia,Adventure,24000,4.7,Temperate
+DES126,London,UK,Europe,Cultural,23000,4.9,Temperate
+DES127,Paris,France,Europe,Cultural,22000,4.7,Temperate
+DES128,Istanbul,Turkey,Europe,Cultural,20000,4.1,Mediterranean
+DES129,Paris,France,Europe,Cultural,22000,4.2,Temperate
+DES130,ZRH,Switzerland,Europe,Cultural,24000,4.5,Continental
+DES131,ZRH,Switzerland,Europe,Cultural,24000,4.4,Continental
+DES132,Dubai,UAE,Middle East,Luxury,20000,4.3,Desert
+DES133,Barcelona,Spain,Europe,Beach & Cultural,21000,4.2,Mediterranean
+DES134,Paris,France,Europe,Cultural,22000,4.5,Temperate
+DES135,Barcelona,Spain,Europe,Beach & Cultural,21000,4.3,Mediterranean
+DES136,Dubai,UAE,Middle East,Luxury,20000,4.6,Desert
+DES137,Barcelona,Spain,Europe,Beach & Cultural,21000,4.2,Mediterranean
+DES138,Barcelona,Spain,Europe,Beach & Cultural,21000,4.1,Mediterranean
+DES139,Bali,Indonesia,Asia,Beach,15000,4.4,Tropical
+DES140,Istanbul,Turkey,Europe,Cultural,20000,4.3,Mediterranean
+DES141,Paris,France,Europe,Cultural,22000,4.7,Temperate
+DES142,Barcelona,Spain,Europe,Beach & Cultural,21000,4.3,Mediterranean
+DES143,London,UK,Europe,Cultural,23000,4.7,Temperate
+DES144,TKY,Japan,Asia,Cultural,25000,4.9,Humid Subtropical
+DES145,Istanbul,Turkey,Europe,Cultural,20000,4.1,Mediterranean
+DES146,Istanbul,Turkey,Europe,Cultural,20000,4,Mediterranean
+DES147,Barcelona,Spain,Europe,Beach & Cultural,21000,4.3,Mediterranean
+DES148,Paris,France,Europe,Cultural,22000,4.7,Temperate
+DES149,TKY,Japan,Asia,Cultural,25000,4.4,Humid Subtropical
+DES150,TKY,Japan,Asia,Cultural,25000,4.5,Humid Subtropical
+DES151,Bali,Indonesia,Asia,Beach,15000,4.7,Tropical
+DES152,Paris,France,Europe,Cultural,22000,4.8,Temperate
+DES153,Sydney,Australia,Australia,Adventure,24000,4.5,Temperate
+DES154,Bali,Indonesia,Asia,Beach,15000,4.4,Tropical
+DES155,ZRH,Switzerland,Europe,Cultural,24000,4.5,Continental
+DES156,Dubai,UAE,Middle East,Luxury,20000,4.7,Desert
+DES157,London,UK,Europe,Cultural,23000,4.5,Temperate
+DES158,Bali,Indonesia,Asia,Beach,15000,4.7,Tropical
+DES159,Dubai,UAE,Middle East,Luxury,20000,4.2,Desert
+DES160,TKY,Japan,Asia,Cultural,25000,4.7,Humid Subtropical
+DES161,Barcelona,Spain,Europe,Beach & Cultural,21000,4.2,Mediterranean
+DES162,Paris,France,Europe,Cultural,22000,4.5,Temperate
+DES163,Dubai,UAE,Middle East,Luxury,20000,4.6,Desert
+DES164,Istanbul,Turkey,Europe,Cultural,20000,3.9,Mediterranean
+DES165,Paris,France,Europe,Cultural,22000,4.3,Temperate
+DES166,ZRH,Switzerland,Europe,Cultural,24000,4.3,Continental
+DES167,ZRH,Switzerland,Europe,Cultural,24000,4.4,Continental
+DES168,Paris,France,Europe,Cultural,22000,4.8,Temperate
+DES169,TKY,Japan,Asia,Cultural,25000,4.4,Humid Subtropical
+DES170,Bali,Indonesia,Asia,Beach,15000,4.5,Tropical
+DES171,Bali,Indonesia,Asia,Beach,15000,4.8,Tropical
+DES172,Sydney,Australia,Australia,Adventure,24000,4.7,Temperate
+DES173,ZRH,Switzerland,Europe,Cultural,24000,4.3,Continental
+DES174,Barcelona,Spain,Europe,Beach & Cultural,21000,4.4,Mediterranean
+DES175,Dubai,UAE,Middle East,Luxury,20000,4.6,Desert
+DES176,Istanbul,Turkey,Europe,Cultural,20000,4.2,Mediterranean
+DES177,Bali,Indonesia,Asia,Beach,15000,4.8,Tropical
+DES178,TKY,Japan,Asia,Cultural,25000,4.5,Humid Subtropical
+DES179,London,UK,Europe,Cultural,23000,4.3,Temperate
+DES180,TKY,Japan,Asia,Cultural,25000,4.5,Humid Subtropical
+DES181,Sydney,Australia,Australia,Adventure,24000,4.5,Temperate
+DES182,ZRH,Switzerland,Europe,Cultural,24000,4.7,Continental
+DES183,Barcelona,Spain,Europe,Beach & Cultural,21000,4.4,Mediterranean
+DES184,TKY,Japan,Asia,Cultural,25000,5,Humid Subtropical
+DES185,Bali,Indonesia,Asia,Beach,15000,4.9,Tropical
+DES186,Istanbul,Turkey,Europe,Cultural,20000,4.2,Mediterranean
+DES187,Sydney,Australia,Australia,Adventure,24000,4.6,Temperate
+DES188,ZRH,Switzerland,Europe,Cultural,24000,4.2,Continental
+DES189,Barcelona,Spain,Europe,Beach & Cultural,21000,4.5,Mediterranean
+DES190,Paris,France,Europe,Cultural,22000,4.6,Temperate
+DES191,Dubai,UAE,Middle East,Luxury,20000,4.2,Desert
+DES192,Bali,Indonesia,Asia,Beach,15000,4.7,Tropical
+DES193,TKY,Japan,Asia,Cultural,25000,4.5,Humid Subtropical
+DES194,Sydney,Australia,Australia,Adventure,24000,4.7,Temperate
+DES195,Sydney,Australia,Australia,Adventure,24000,4.3,Temperate
+DES196,Barcelona,Spain,Europe,Beach & Cultural,21000,4.4,Mediterranean
+DES197,Sydney,Australia,Australia,Adventure,24000,4.3,Temperate
+DES198,Bali,Indonesia,Asia,Beach,15000,4.5,Tropical
+DES199,London,UK,Europe,Cultural,23000,4.5,Temperate
+DES200,TKY,Japan,Asia,Cultural,25000,4.5,Humid Subtropical
+DES201,ZRH,Switzerland,Europe,Cultural,24000,4.1,Continental
+DES202,Dubai,UAE,Middle East,Luxury,20000,4.2,Desert
+DES203,Sydney,Australia,Australia,Adventure,24000,4.3,Temperate
+DES204,Bali,Indonesia,Asia,Beach,15000,4.5,Tropical
+DES205,Dubai,UAE,Middle East,Luxury,20000,4.5,Desert
+DES206,Dubai,UAE,Middle East,Luxury,20000,4.6,Desert
+DES207,Istanbul,Turkey,Europe,Cultural,20000,4.4,Mediterranean
+DES208,London,UK,Europe,Cultural,23000,4.9,Temperate
+DES209,London,UK,Europe,Cultural,23000,4.7,Temperate
+DES210,ZRH,Switzerland,Europe,Cultural,24000,4.3,Continental
+DES211,Dubai,UAE,Middle East,Luxury,20000,4.2,Desert
+DES212,TKY,Japan,Asia,Cultural,25000,4.6,Humid Subtropical
+DES213,Bali,Indonesia,Asia,Beach,15000,4.6,Tropical
+DES214,ZRH,Switzerland,Europe,Cultural,24000,4.6,Continental
+DES215,Istanbul,Turkey,Europe,Cultural,20000,4.3,Mediterranean
+DES216,Istanbul,Turkey,Europe,Cultural,20000,3.9,Mediterranean
+DES217,ZRH,Switzerland,Europe,Cultural,24000,4.6,Continental
+DES218,Sydney,Australia,Australia,Adventure,24000,4.4,Temperate
+DES219,Paris,France,Europe,Cultural,22000,4.7,Temperate
+DES220,London,UK,Europe,Cultural,23000,4.6,Temperate
+DES221,Bali,Indonesia,Asia,Beach,15000,4.9,Tropical
+DES222,London,UK,Europe,Cultural,23000,4.5,Temperate
+DES223,London,UK,Europe,Cultural,23000,4.6,Temperate
+DES224,TKY,Japan,Asia,Cultural,25000,4.7,Humid Subtropical
+DES225,TKY,Japan,Asia,Cultural,25000,4.5,Humid Subtropical
+DES226,Istanbul,Turkey,Europe,Cultural,20000,4.4,Mediterranean
+DES227,London,UK,Europe,Cultural,23000,4.7,Temperate
+DES228,Barcelona,Spain,Europe,Beach & Cultural,21000,4.2,Mediterranean
+DES229,Istanbul,Turkey,Europe,Cultural,20000,4.1,Mediterranean
+DES230,Dubai,UAE,Middle East,Luxury,20000,4.6,Desert
+DES231,Barcelona,Spain,Europe,Beach & Cultural,21000,4.5,Mediterranean
+DES232,Barcelona,Spain,Europe,Beach & Cultural,21000,4.4,Mediterranean
+DES233,Barcelona,Spain,Europe,Beach & Cultural,21000,4.6,Mediterranean
+DES234,TKY,Japan,Asia,Cultural,25000,4.6,Humid Subtropical
+DES235,London,UK,Europe,Cultural,23000,4.9,Temperate
+DES236,Dubai,UAE,Middle East,Luxury,20000,4.3,Desert
+DES237,Bali,Indonesia,Asia,Beach,15000,4.6,Tropical
+DES238,Bali,Indonesia,Asia,Beach,15000,4.9,Tropical
+DES239,Dubai,UAE,Middle East,Luxury,20000,4.6,Desert
+DES240,Dubai,UAE,Middle East,Luxury,20000,4.4,Desert
+DES241,Bali,Indonesia,Asia,Beach,15000,4.5,Tropical
+DES242,Paris,France,Europe,Cultural,22000,4.4,Temperate
+DES243,Sydney,Australia,Australia,Adventure,24000,4.6,Temperate
+DES244,Barcelona,Spain,Europe,Beach & Cultural,21000,4.2,Mediterranean
+DES245,TKY,Japan,Asia,Cultural,25000,4.6,Humid Subtropical
+DES246,Sydney,Australia,Australia,Adventure,24000,4.4,Temperate
+DES247,ZRH,Switzerland,Europe,Cultural,24000,4.5,Continental
+DES248,Paris,France,Europe,Cultural,22000,4.3,Temperate
+DES249,ZRH,Switzerland,Europe,Cultural,24000,4.4,Continental
+DES250,Sydney,Australia,Australia,Adventure,24000,4.6,Temperate
+DES251,Bali,Indonesia,Asia,Beach,15000,4.4,Tropical
+DES252,Dubai,UAE,Middle East,Luxury,20000,4.4,Desert
+DES253,Istanbul,Turkey,Europe,Cultural,20000,4.1,Mediterranean
+DES254,Istanbul,Turkey,Europe,Cultural,20000,4.1,Mediterranean
+DES255,Sydney,Australia,Australia,Adventure,24000,4.7,Temperate
+DES256,Bali,Indonesia,Asia,Beach,15000,4.5,Tropical
+DES257,TKY,Japan,Asia,Cultural,25000,4.5,Humid Subtropical
+DES258,Paris,France,Europe,Cultural,22000,4.4,Temperate
+DES259,Bali,Indonesia,Asia,Beach,15000,4.4,Tropical
+DES260,Sydney,Australia,Australia,Adventure,24000,4.3,Temperate
+DES261,Dubai,UAE,Middle East,Luxury,20000,4.1,Desert
+DES262,Istanbul,Turkey,Europe,Cultural,20000,4.1,Mediterranean
+DES263,Sydney,Australia,Australia,Adventure,24000,4.2,Temperate
+DES264,Dubai,UAE,Middle East,Luxury,20000,4.3,Desert
+DES265,Bali,Indonesia,Asia,Beach,15000,4.5,Tropical
+DES266,TKY,Japan,Asia,Cultural,25000,5,Humid Subtropical
+DES267,Istanbul,Turkey,Europe,Cultural,20000,4.1,Mediterranean
+DES268,London,UK,Europe,Cultural,23000,4.7,Temperate
+DES269,Sydney,Australia,Australia,Adventure,24000,4.6,Temperate
+DES270,Sydney,Australia,Australia,Adventure,24000,4.4,Temperate
+DES271,Sydney,Australia,Australia,Adventure,24000,4.7,Temperate
+DES272,Istanbul,Turkey,Europe,Cultural,20000,3.9,Mediterranean
+DES273,Sydney,Australia,Australia,Adventure,24000,4.6,Temperate
+DES274,ZRH,Switzerland,Europe,Cultural,24000,4.1,Continental
+DES275,ZRH,Switzerland,Europe,Cultural,24000,4.3,Continental
+DES276,Istanbul,Turkey,Europe,Cultural,20000,4.4,Mediterranean
+DES277,Barcelona,Spain,Europe,Beach & Cultural,21000,4,Mediterranean
+DES278,Barcelona,Spain,Europe,Beach & Cultural,21000,4.5,Mediterranean
+DES279,London,UK,Europe,Cultural,23000,4.4,Temperate
+DES280,London,UK,Europe,Cultural,23000,4.6,Temperate
+DES281,Barcelona,Spain,Europe,Beach & Cultural,21000,4.1,Mediterranean
+DES282,Istanbul,Turkey,Europe,Cultural,20000,3.9,Mediterranean
+DES283,Paris,France,Europe,Cultural,22000,4.2,Temperate
+DES284,London,UK,Europe,Cultural,23000,4.5,Temperate
+DES285,Paris,France,Europe,Cultural,22000,4.5,Temperate
+DES286,TKY,Japan,Asia,Cultural,25000,4.9,Humid Subtropical
+DES287,ZRH,Switzerland,Europe,Cultural,24000,4.7,Continental
+DES288,TKY,Japan,Asia,Cultural,25000,4.9,Humid Subtropical
+DES289,London,UK,Europe,Cultural,23000,4.3,Temperate
+DES290,ZRH,Switzerland,Europe,Cultural,24000,4.1,Continental
+DES291,Dubai,UAE,Middle East,Luxury,20000,4.3,Desert
+DES292,TKY,Japan,Asia,Cultural,25000,4.6,Humid Subtropical
+DES293,TKY,Japan,Asia,Cultural,25000,5,Humid Subtropical
+DES294,Istanbul,Turkey,Europe,Cultural,20000,4,Mediterranean
+DES295,Sydney,Australia,Australia,Adventure,24000,4.5,Temperate
+DES296,Dubai,UAE,Middle East,Luxury,20000,4.6,Desert
+DES297,Bali,Indonesia,Asia,Beach,15000,4.6,Tropical
+DES298,ZRH,Switzerland,Europe,Cultural,24000,4.5,Continental
+DES299,London,UK,Europe,Cultural,23000,4.7,Temperate
+DES300,Sydney,Australia,Australia,Adventure,24000,4.6,Temperate
+DES301,TKY,Japan,Asia,Cultural,25000,4.9,Humid Subtropical
+DES302,Sydney,Australia,Australia,Adventure,24000,4.5,Temperate
+DES303,Barcelona,Spain,Europe,Beach & Cultural,21000,4.5,Mediterranean
+DES304,TKY,Japan,Asia,Cultural,25000,4.9,Humid Subtropical
+DES305,TKY,Japan,Asia,Cultural,25000,4.9,Humid Subtropical
+DES306,TKY,Japan,Asia,Cultural,25000,5,Humid Subtropical
+DES307,TKY,Japan,Asia,Cultural,25000,4.8,Humid Subtropical
+DES308,London,UK,Europe,Cultural,23000,4.7,Temperate
+DES309,London,UK,Europe,Cultural,23000,4.4,Temperate
+DES310,Dubai,UAE,Middle East,Luxury,20000,4.2,Desert
+DES311,Dubai,UAE,Middle East,Luxury,20000,4.4,Desert
+DES312,ZRH,Switzerland,Europe,Cultural,24000,4.7,Continental
+DES313,TKY,Japan,Asia,Cultural,25000,4.6,Humid Subtropical
+DES314,Barcelona,Spain,Europe,Beach & Cultural,21000,4.2,Mediterranean
+DES315,Paris,France,Europe,Cultural,22000,4.6,Temperate
+DES316,Paris,France,Europe,Cultural,22000,4.4,Temperate
+DES317,Paris,France,Europe,Cultural,22000,4.4,Temperate
+DES318,London,UK,Europe,Cultural,23000,4.4,Temperate
+DES319,Paris,France,Europe,Cultural,22000,4.2,Temperate
+DES320,Sydney,Australia,Australia,Adventure,24000,4.5,Temperate
+DES321,Paris,France,Europe,Cultural,22000,4.6,Temperate
+DES322,Sydney,Australia,Australia,Adventure,24000,4.5,Temperate
+DES323,Sydney,Australia,Australia,Adventure,24000,4.3,Temperate
+DES324,ZRH,Switzerland,Europe,Cultural,24000,4.5,Continental
+DES325,Bali,Indonesia,Asia,Beach,15000,4.4,Tropical
+DES326,Istanbul,Turkey,Europe,Cultural,20000,4,Mediterranean
+DES327,TKY,Japan,Asia,Cultural,25000,4.8,Humid Subtropical
+DES328,ZRH,Switzerland,Europe,Cultural,24000,4.5,Continental
+DES329,Paris,France,Europe,Cultural,22000,4.3,Temperate
+DES330,Paris,France,Europe,Cultural,22000,4.5,Temperate
+DES331,Paris,France,Europe,Cultural,22000,4.2,Temperate
+DES332,Sydney,Australia,Australia,Adventure,24000,4.7,Temperate
+DES333,TKY,Japan,Asia,Cultural,25000,4.8,Humid Subtropical
+DES334,Istanbul,Turkey,Europe,Cultural,20000,4.1,Mediterranean
+DES335,Sydney,Australia,Australia,Adventure,24000,4.8,Temperate
+DES336,Sydney,Australia,Australia,Adventure,24000,4.6,Temperate
+DES337,ZRH,Switzerland,Europe,Cultural,24000,4.7,Continental
+DES338,Dubai,UAE,Middle East,Luxury,20000,4.6,Desert
+DES339,Istanbul,Turkey,Europe,Cultural,20000,4.3,Mediterranean
+DES340,TKY,Japan,Asia,Cultural,25000,4.9,Humid Subtropical
+DES341,TKY,Japan,Asia,Cultural,25000,4.9,Humid Subtropical
+DES342,ZRH,Switzerland,Europe,Cultural,24000,4.4,Continental
+DES343,Dubai,UAE,Middle East,Luxury,20000,4.4,Desert
+DES344,Barcelona,Spain,Europe,Beach & Cultural,21000,4.1,Mediterranean
+DES345,Barcelona,Spain,Europe,Beach & Cultural,21000,4.4,Mediterranean
+DES346,Paris,France,Europe,Cultural,22000,4.6,Temperate
+DES347,TKY,Japan,Asia,Cultural,25000,4.7,Humid Subtropical
+DES348,Barcelona,Spain,Europe,Beach & Cultural,21000,4.1,Mediterranean
+DES349,London,UK,Europe,Cultural,23000,4.8,Temperate
+DES350,ZRH,Switzerland,Europe,Cultural,24000,4.7,Continental
+DES351,TKY,Japan,Asia,Cultural,25000,4.6,Humid Subtropical
+DES352,London,UK,Europe,Cultural,23000,4.8,Temperate
+DES353,TKY,Japan,Asia,Cultural,25000,4.6,Humid Subtropical
+DES354,London,UK,Europe,Cultural,23000,4.4,Temperate
+DES355,Bali,Indonesia,Asia,Beach,15000,4.6,Tropical
+DES356,Sydney,Australia,Australia,Adventure,24000,4.3,Temperate
+DES357,Bali,Indonesia,Asia,Beach,15000,4.9,Tropical
+DES358,Dubai,UAE,Middle East,Luxury,20000,4.5,Desert
+DES359,Barcelona,Spain,Europe,Beach & Cultural,21000,4.4,Mediterranean
+DES360,London,UK,Europe,Cultural,23000,4.7,Temperate
+DES361,Paris,France,Europe,Cultural,22000,4.8,Temperate
+DES362,London,UK,Europe,Cultural,23000,4.7,Temperate
+DES363,London,UK,Europe,Cultural,23000,4.7,Temperate
+DES364,London,UK,Europe,Cultural,23000,4.6,Temperate
+DES365,TKY,Japan,Asia,Cultural,25000,4.6,Humid Subtropical
+DES366,Barcelona,Spain,Europe,Beach & Cultural,21000,4.1,Mediterranean
+DES367,Sydney,Australia,Australia,Adventure,24000,4.5,Temperate
+DES368,Istanbul,Turkey,Europe,Cultural,20000,4.2,Mediterranean
+DES369,Istanbul,Turkey,Europe,Cultural,20000,3.9,Mediterranean
+DES370,TKY,Japan,Asia,Cultural,25000,4.6,Humid Subtropical
+DES371,Bali,Indonesia,Asia,Beach,15000,4.8,Tropical
+DES372,TKY,Japan,Asia,Cultural,25000,4.5,Humid Subtropical
+DES373,Istanbul,Turkey,Europe,Cultural,20000,4.2,Mediterranean
+DES374,London,UK,Europe,Cultural,23000,4.7,Temperate
+DES375,Paris,France,Europe,Cultural,22000,4.6,Temperate
+DES376,Dubai,UAE,Middle East,Luxury,20000,4.5,Desert
+DES377,ZRH,Switzerland,Europe,Cultural,24000,4.7,Continental
+DES378,Istanbul,Turkey,Europe,Cultural,20000,4,Mediterranean
+DES379,London,UK,Europe,Cultural,23000,4.7,Temperate
+DES380,ZRH,Switzerland,Europe,Cultural,24000,4.4,Continental
+DES381,ZRH,Switzerland,Europe,Cultural,24000,4.3,Continental
+DES382,Paris,France,Europe,Cultural,22000,4.4,Temperate
+DES383,Paris,France,Europe,Cultural,22000,4.5,Temperate
+DES384,Dubai,UAE,Middle East,Luxury,20000,4.5,Desert
+DES385,Barcelona,Spain,Europe,Beach & Cultural,21000,4.2,Mediterranean
+DES386,ZRH,Switzerland,Europe,Cultural,24000,4.6,Continental
+DES387,Istanbul,Turkey,Europe,Cultural,20000,4.3,Mediterranean
+DES388,Bali,Indonesia,Asia,Beach,15000,4.6,Tropical
+DES389,ZRH,Switzerland,Europe,Cultural,24000,4.6,Continental
+DES390,Istanbul,Turkey,Europe,Cultural,20000,4.1,Mediterranean
+DES391,Sydney,Australia,Australia,Adventure,24000,4.3,Temperate
+DES392,Paris,France,Europe,Cultural,22000,4.4,Temperate
+DES393,Sydney,Australia,Australia,Adventure,24000,4.3,Temperate
+DES394,Dubai,UAE,Middle East,Luxury,20000,4.5,Desert
+DES395,Bali,Indonesia,Asia,Beach,15000,4.7,Tropical
+DES396,Paris,France,Europe,Cultural,22000,4.6,Temperate
+DES397,Istanbul,Turkey,Europe,Cultural,20000,4.1,Mediterranean
+DES398,Istanbul,Turkey,Europe,Cultural,20000,3.9,Mediterranean
+DES399,ZRH,Switzerland,Europe,Cultural,24000,4.6,Continental
+DES400,Dubai,UAE,Middle East,Luxury,20000,4.6,Desert
+DES401,Barcelona,Spain,Europe,Beach & Cultural,21000,4.2,Mediterranean
+DES402,ZRH,Switzerland,Europe,Cultural,24000,4.2,Continental
+DES403,Dubai,UAE,Middle East,Luxury,20000,4.1,Desert
+DES404,Bali,Indonesia,Asia,Beach,15000,4.6,Tropical
+DES405,TKY,Japan,Asia,Cultural,25000,4.9,Humid Subtropical
+DES406,TKY,Japan,Asia,Cultural,25000,5,Humid Subtropical
+DES407,Barcelona,Spain,Europe,Beach & Cultural,21000,4.6,Mediterranean
+DES408,Istanbul,Turkey,Europe,Cultural,20000,4.3,Mediterranean
+DES409,Istanbul,Turkey,Europe,Cultural,20000,4,Mediterranean
+DES410,TKY,Japan,Asia,Cultural,25000,4.7,Humid Subtropical
+DES411,Barcelona,Spain,Europe,Beach & Cultural,21000,4.4,Mediterranean
+DES412,Barcelona,Spain,Europe,Beach & Cultural,21000,4.4,Mediterranean
+DES413,Dubai,UAE,Middle East,Luxury,20000,4.7,Desert
+DES414,Paris,France,Europe,Cultural,22000,4.5,Temperate
+DES415,ZRH,Switzerland,Europe,Cultural,24000,4.7,Continental
+DES416,Paris,France,Europe,Cultural,22000,4.5,Temperate
+DES417,Paris,France,Europe,Cultural,22000,4.3,Temperate
+DES418,Barcelona,Spain,Europe,Beach & Cultural,21000,4.6,Mediterranean
+DES419,Bali,Indonesia,Asia,Beach,15000,4.9,Tropical
+DES420,Bali,Indonesia,Asia,Beach,15000,4.5,Tropical
+DES421,Barcelona,Spain,Europe,Beach & Cultural,21000,4.3,Mediterranean
+DES422,TKY,Japan,Asia,Cultural,25000,4.6,Humid Subtropical
+DES423,Dubai,UAE,Middle East,Luxury,20000,4.5,Desert
+DES424,Dubai,UAE,Middle East,Luxury,20000,4.6,Desert
+DES425,Dubai,UAE,Middle East,Luxury,20000,4.5,Desert
+DES426,Bali,Indonesia,Asia,Beach,15000,4.4,Tropical
+DES427,Paris,France,Europe,Cultural,22000,4.6,Temperate
+DES428,Bali,Indonesia,Asia,Beach,15000,4.3,Tropical
+DES429,Sydney,Australia,Australia,Adventure,24000,4.3,Temperate
+DES430,Bali,Indonesia,Asia,Beach,15000,4.6,Tropical
+DES431,ZRH,Switzerland,Europe,Cultural,24000,4.3,Continental
+DES432,Dubai,UAE,Middle East,Luxury,20000,4.1,Desert
+DES433,Barcelona,Spain,Europe,Beach & Cultural,21000,4.4,Mediterranean
+DES434,Bali,Indonesia,Asia,Beach,15000,4.4,Tropical
+DES435,ZRH,Switzerland,Europe,Cultural,24000,4.7,Continental
+DES436,Istanbul,Turkey,Europe,Cultural,20000,4.4,Mediterranean
+DES437,Sydney,Australia,Australia,Adventure,24000,4.2,Temperate
+DES438,Barcelona,Spain,Europe,Beach & Cultural,21000,4.1,Mediterranean
+DES439,Bali,Indonesia,Asia,Beach,15000,4.7,Tropical
+DES440,Bali,Indonesia,Asia,Beach,15000,4.7,Tropical
+DES441,Paris,France,Europe,Cultural,22000,4.6,Temperate
+DES442,London,UK,Europe,Cultural,23000,4.4,Temperate
+DES443,Sydney,Australia,Australia,Adventure,24000,4.7,Temperate
+DES444,Istanbul,Turkey,Europe,Cultural,20000,4.5,Mediterranean
+DES445,Istanbul,Turkey,Europe,Cultural,20000,4.2,Mediterranean
+DES446,Sydney,Australia,Australia,Adventure,24000,4.7,Temperate
+DES447,Barcelona,Spain,Europe,Beach & Cultural,21000,4.5,Mediterranean
+DES448,Barcelona,Spain,Europe,Beach & Cultural,21000,4.1,Mediterranean
+DES449,Sydney,Australia,Australia,Adventure,24000,4.5,Temperate
+DES450,Dubai,UAE,Middle East,Luxury,20000,4.3,Desert
+DES451,Bali,Indonesia,Asia,Beach,15000,4.5,Tropical
+DES452,Paris,France,Europe,Cultural,22000,4.7,Temperate
+DES453,Sydney,Australia,Australia,Adventure,24000,4.6,Temperate
+DES454,Paris,France,Europe,Cultural,22000,4.7,Temperate
+DES455,ZRH,Switzerland,Europe,Cultural,24000,4.5,Continental
+DES456,TKY,Japan,Asia,Cultural,25000,4.5,Humid Subtropical
+DES457,ZRH,Switzerland,Europe,Cultural,24000,4.5,Continental
+DES458,Sydney,Australia,Australia,Adventure,24000,4.3,Temperate
+DES459,Barcelona,Spain,Europe,Beach & Cultural,21000,4.1,Mediterranean
+DES460,Barcelona,Spain,Europe,Beach & Cultural,21000,4.4,Mediterranean
+DES461,Bali,Indonesia,Asia,Beach,15000,4.7,Tropical
+DES462,London,UK,Europe,Cultural,23000,4.9,Temperate
+DES463,Barcelona,Spain,Europe,Beach & Cultural,21000,4.3,Mediterranean
+DES464,London,UK,Europe,Cultural,23000,4.3,Temperate
+DES465,London,UK,Europe,Cultural,23000,4.5,Temperate
+DES466,Bali,Indonesia,Asia,Beach,15000,4.8,Tropical
+DES467,ZRH,Switzerland,Europe,Cultural,24000,4.1,Continental
+DES468,London,UK,Europe,Cultural,23000,4.6,Temperate
+DES469,Barcelona,Spain,Europe,Beach & Cultural,21000,4,Mediterranean
+DES470,Sydney,Australia,Australia,Adventure,24000,4.3,Temperate
+DES471,Paris,France,Europe,Cultural,22000,4.8,Temperate
+DES472,Sydney,Australia,Australia,Adventure,24000,4.6,Temperate
+DES473,Sydney,Australia,Australia,Adventure,24000,4.5,Temperate
+DES474,Barcelona,Spain,Europe,Beach & Cultural,21000,4.2,Mediterranean
+DES475,TKY,Japan,Asia,Cultural,25000,4.7,Humid Subtropical
+DES476,Dubai,UAE,Middle East,Luxury,20000,4.2,Desert
+DES477,Dubai,UAE,Middle East,Luxury,20000,4.2,Desert
+DES478,Istanbul,Turkey,Europe,Cultural,20000,4.1,Mediterranean
+DES479,TKY,Japan,Asia,Cultural,25000,4.6,Humid Subtropical
+DES480,Sydney,Australia,Australia,Adventure,24000,4.4,Temperate
+DES481,Bali,Indonesia,Asia,Beach,15000,4.7,Tropical
+DES482,Barcelona,Spain,Europe,Beach & Cultural,21000,4.2,Mediterranean
+DES483,TKY,Japan,Asia,Cultural,25000,4.6,Humid Subtropical
+DES484,Dubai,UAE,Middle East,Luxury,20000,4.3,Desert
+DES485,Bali,Indonesia,Asia,Beach,15000,4.7,Tropical
+DES486,Paris,France,Europe,Cultural,22000,4.6,Temperate
+DES487,TKY,Japan,Asia,Cultural,25000,4.6,Humid Subtropical
+DES488,Bali,Indonesia,Asia,Beach,15000,4.8,Tropical
+DES489,Barcelona,Spain,Europe,Beach & Cultural,21000,4.6,Mediterranean
+DES490,Istanbul,Turkey,Europe,Cultural,20000,4.3,Mediterranean
+DES491,TKY,Japan,Asia,Cultural,25000,4.5,Humid Subtropical
+DES492,Dubai,UAE,Middle East,Luxury,20000,4.4,Desert
+DES493,Barcelona,Spain,Europe,Beach & Cultural,21000,4.3,Mediterranean
+DES494,Sydney,Australia,Australia,Adventure,24000,4.4,Temperate
+DES495,ZRH,Switzerland,Europe,Cultural,24000,4.5,Continental
+DES496,ZRH,Switzerland,Europe,Cultural,24000,4.5,Continental
+DES497,Bali,Indonesia,Asia,Beach,15000,4.8,Tropical
+DES498,Paris,France,Europe,Cultural,22000,4.2,Temperate
+DES499,TKY,Japan,Asia,Cultural,25000,4.9,Humid Subtropical
+DES500,Bali,Indonesia,Asia,Beach,15000,4.5,Tropical
+DES501,Paris,France,Europe,Cultural,22000,4.6,Temperate
+DES502,London,UK,Europe,Cultural,23000,4.6,Temperate
+DES503,ZRH,Switzerland,Europe,Cultural,24000,4.2,Continental
+DES504,Paris,France,Europe,Cultural,22000,4.3,Temperate
+DES505,ZRH,Switzerland,Europe,Cultural,24000,4.1,Continental
+DES506,ZRH,Switzerland,Europe,Cultural,24000,4.6,Continental
+DES507,Bali,Indonesia,Asia,Beach,15000,4.8,Tropical
+DES508,Istanbul,Turkey,Europe,Cultural,20000,4.2,Mediterranean
+DES509,Dubai,UAE,Middle East,Luxury,20000,4.4,Desert
+DES510,Barcelona,Spain,Europe,Beach & Cultural,21000,4.4,Mediterranean
+DES511,Sydney,Australia,Australia,Adventure,24000,4.5,Temperate
+DES512,Bali,Indonesia,Asia,Beach,15000,4.7,Tropical
+DES513,TKY,Japan,Asia,Cultural,25000,4.5,Humid Subtropical
+DES514,ZRH,Switzerland,Europe,Cultural,24000,4.6,Continental
+DES515,Barcelona,Spain,Europe,Beach & Cultural,21000,4,Mediterranean
+DES516,Paris,France,Europe,Cultural,22000,4.6,Temperate
+DES517,TKY,Japan,Asia,Cultural,25000,4.7,Humid Subtropical
+DES518,Barcelona,Spain,Europe,Beach & Cultural,21000,4.5,Mediterranean
+DES519,Barcelona,Spain,Europe,Beach & Cultural,21000,4.3,Mediterranean
+DES520,Istanbul,Turkey,Europe,Cultural,20000,4.2,Mediterranean
+DES521,ZRH,Switzerland,Europe,Cultural,24000,4.1,Continental
+DES522,Dubai,UAE,Middle East,Luxury,20000,4.2,Desert
+DES523,Paris,France,Europe,Cultural,22000,4.4,Temperate
+DES524,Barcelona,Spain,Europe,Beach & Cultural,21000,4.5,Mediterranean
+DES525,Istanbul,Turkey,Europe,Cultural,20000,4.2,Mediterranean
+DES526,Barcelona,Spain,Europe,Beach & Cultural,21000,4,Mediterranean
+DES527,Paris,France,Europe,Cultural,22000,4.3,Temperate
+DES528,Barcelona,Spain,Europe,Beach & Cultural,21000,4.5,Mediterranean
+DES529,ZRH,Switzerland,Europe,Cultural,24000,4.1,Continental
+DES530,TKY,Japan,Asia,Cultural,25000,4.9,Humid Subtropical
+DES531,ZRH,Switzerland,Europe,Cultural,24000,4.6,Continental
+DES532,Bali,Indonesia,Asia,Beach,15000,4.8,Tropical
+DES533,ZRH,Switzerland,Europe,Cultural,24000,4.2,Continental
+DES534,TKY,Japan,Asia,Cultural,25000,4.9,Humid Subtropical
+DES535,Paris,France,Europe,Cultural,22000,4.5,Temperate
+DES536,ZRH,Switzerland,Europe,Cultural,24000,4.6,Continental
+DES537,Dubai,UAE,Middle East,Luxury,20000,4.2,Desert
+DES538,TKY,Japan,Asia,Cultural,25000,4.9,Humid Subtropical
+DES539,Bali,Indonesia,Asia,Beach,15000,4.4,Tropical
+DES540,London,UK,Europe,Cultural,23000,4.5,Temperate
+DES541,Dubai,UAE,Middle East,Luxury,20000,4.5,Desert
+DES542,Dubai,UAE,Middle East,Luxury,20000,4.5,Desert
+DES543,Barcelona,Spain,Europe,Beach & Cultural,21000,4.2,Mediterranean
+DES544,Sydney,Australia,Australia,Adventure,24000,4.2,Temperate
+DES545,Paris,France,Europe,Cultural,22000,4.4,Temperate
+DES546,London,UK,Europe,Cultural,23000,4.8,Temperate
+DES547,Bali,Indonesia,Asia,Beach,15000,4.7,Tropical
+DES548,ZRH,Switzerland,Europe,Cultural,24000,4.2,Continental
+DES549,Sydney,Australia,Australia,Adventure,24000,4.7,Temperate
+DES550,ZRH,Switzerland,Europe,Cultural,24000,4.2,Continental
+DES551,Istanbul,Turkey,Europe,Cultural,20000,4.1,Mediterranean
+DES552,TKY,Japan,Asia,Cultural,25000,4.6,Humid Subtropical
+DES553,London,UK,Europe,Cultural,23000,4.4,Temperate
+DES554,Istanbul,Turkey,Europe,Cultural,20000,4.1,Mediterranean
+DES555,Paris,France,Europe,Cultural,22000,4.3,Temperate
+DES556,ZRH,Switzerland,Europe,Cultural,24000,4.6,Continental
+DES557,TKY,Japan,Asia,Cultural,25000,4.5,Humid Subtropical
+DES558,Dubai,UAE,Middle East,Luxury,20000,4.4,Desert
+DES559,Sydney,Australia,Australia,Adventure,24000,4.2,Temperate
+DES560,Bali,Indonesia,Asia,Beach,15000,4.4,Tropical
+DES561,Barcelona,Spain,Europe,Beach & Cultural,21000,4.4,Mediterranean
+DES562,Sydney,Australia,Australia,Adventure,24000,4.4,Temperate
+DES563,Sydney,Australia,Australia,Adventure,24000,4.2,Temperate
+DES564,Paris,France,Europe,Cultural,22000,4.4,Temperate
+DES565,Dubai,UAE,Middle East,Luxury,20000,4.1,Desert
+DES566,Barcelona,Spain,Europe,Beach & Cultural,21000,4.4,Mediterranean
+DES567,Istanbul,Turkey,Europe,Cultural,20000,4,Mediterranean
+DES568,TKY,Japan,Asia,Cultural,25000,4.8,Humid Subtropical
+DES569,Dubai,UAE,Middle East,Luxury,20000,4.6,Desert
+DES570,Dubai,UAE,Middle East,Luxury,20000,4.2,Desert
+DES571,Istanbul,Turkey,Europe,Cultural,20000,4.4,Mediterranean
+DES572,Bali,Indonesia,Asia,Beach,15000,4.4,Tropical
+DES573,ZRH,Switzerland,Europe,Cultural,24000,4.3,Continental
+DES574,Paris,France,Europe,Cultural,22000,4.6,Temperate
+DES575,ZRH,Switzerland,Europe,Cultural,24000,4.6,Continental
+DES576,London,UK,Europe,Cultural,23000,4.5,Temperate
+DES577,London,UK,Europe,Cultural,23000,4.8,Temperate
+DES578,ZRH,Switzerland,Europe,Cultural,24000,4.6,Continental
+DES579,Bali,Indonesia,Asia,Beach,15000,4.5,Tropical
+DES580,Istanbul,Turkey,Europe,Cultural,20000,4.2,Mediterranean
+DES581,Sydney,Australia,Australia,Adventure,24000,4.3,Temperate
+DES582,TKY,Japan,Asia,Cultural,25000,4.5,Humid Subtropical
+DES583,Sydney,Australia,Australia,Adventure,24000,4.6,Temperate
+DES584,Paris,France,Europe,Cultural,22000,4.7,Temperate
+DES585,Barcelona,Spain,Europe,Beach & Cultural,21000,4.4,Mediterranean
+DES586,Paris,France,Europe,Cultural,22000,4.4,Temperate
+DES587,Paris,France,Europe,Cultural,22000,4.6,Temperate
+DES588,Barcelona,Spain,Europe,Beach & Cultural,21000,4.4,Mediterranean
+DES589,London,UK,Europe,Cultural,23000,4.8,Temperate
+DES590,Sydney,Australia,Australia,Adventure,24000,4.7,Temperate
+DES591,ZRH,Switzerland,Europe,Cultural,24000,4.4,Continental
+DES592,Bali,Indonesia,Asia,Beach,15000,4.8,Tropical
+DES593,London,UK,Europe,Cultural,23000,4.5,Temperate
+DES594,Dubai,UAE,Middle East,Luxury,20000,4.7,Desert
+DES595,Sydney,Australia,Australia,Adventure,24000,4.6,Temperate
+DES596,Barcelona,Spain,Europe,Beach & Cultural,21000,4.5,Mediterranean
+DES597,Bali,Indonesia,Asia,Beach,15000,4.7,Tropical
+DES598,TKY,Japan,Asia,Cultural,25000,4.4,Humid Subtropical
+DES599,Barcelona,Spain,Europe,Beach & Cultural,21000,4.4,Mediterranean
+DES600,Paris,France,Europe,Cultural,22000,4.3,Temperate
+DES601,Paris,France,Europe,Cultural,22000,4.7,Temperate
+DES602,London,UK,Europe,Cultural,23000,4.5,Temperate
+DES603,Istanbul,Turkey,Europe,Cultural,20000,4.3,Mediterranean
+DES604,Barcelona,Spain,Europe,Beach & Cultural,21000,4.4,Mediterranean
+DES605,Bali,Indonesia,Asia,Beach,15000,4.4,Tropical
+DES606,London,UK,Europe,Cultural,23000,4.9,Temperate
+DES607,Bali,Indonesia,Asia,Beach,15000,4.8,Tropical
+DES608,Istanbul,Turkey,Europe,Cultural,20000,4.2,Mediterranean
+DES609,Istanbul,Turkey,Europe,Cultural,20000,4.4,Mediterranean
+DES610,TKY,Japan,Asia,Cultural,25000,4.7,Humid Subtropical
+DES611,Dubai,UAE,Middle East,Luxury,20000,4.3,Desert
+DES612,Bali,Indonesia,Asia,Beach,15000,4.7,Tropical
+DES613,TKY,Japan,Asia,Cultural,25000,4.7,Humid Subtropical
+DES614,Bali,Indonesia,Asia,Beach,15000,4.7,Tropical
+DES615,TKY,Japan,Asia,Cultural,25000,4.5,Humid Subtropical
+DES616,London,UK,Europe,Cultural,23000,4.4,Temperate
+DES617,Barcelona,Spain,Europe,Beach & Cultural,21000,4.3,Mediterranean
+DES618,Sydney,Australia,Australia,Adventure,24000,4.3,Temperate
+DES619,Paris,France,Europe,Cultural,22000,4.7,Temperate
+DES620,ZRH,Switzerland,Europe,Cultural,24000,4.5,Continental
+DES621,Dubai,UAE,Middle East,Luxury,20000,4.5,Desert
+DES622,Sydney,Australia,Australia,Adventure,24000,4.3,Temperate
+DES623,ZRH,Switzerland,Europe,Cultural,24000,4.4,Continental
+DES624,London,UK,Europe,Cultural,23000,4.6,Temperate
+DES625,London,UK,Europe,Cultural,23000,4.9,Temperate
+DES626,ZRH,Switzerland,Europe,Cultural,24000,4.6,Continental
+DES627,Bali,Indonesia,Asia,Beach,15000,4.5,Tropical
+DES628,Istanbul,Turkey,Europe,Cultural,20000,4.4,Mediterranean
+DES629,ZRH,Switzerland,Europe,Cultural,24000,4.5,Continental
+DES630,Dubai,UAE,Middle East,Luxury,20000,4.3,Desert
+DES631,Istanbul,Turkey,Europe,Cultural,20000,4,Mediterranean
+DES632,ZRH,Switzerland,Europe,Cultural,24000,4.6,Continental
+DES633,Istanbul,Turkey,Europe,Cultural,20000,3.9,Mediterranean
+DES634,ZRH,Switzerland,Europe,Cultural,24000,4.5,Continental
+DES635,Barcelona,Spain,Europe,Beach & Cultural,21000,4.1,Mediterranean
+DES636,Sydney,Australia,Australia,Adventure,24000,4.8,Temperate
+DES637,ZRH,Switzerland,Europe,Cultural,24000,4.6,Continental
+DES638,Istanbul,Turkey,Europe,Cultural,20000,4.1,Mediterranean
+DES639,ZRH,Switzerland,Europe,Cultural,24000,4.6,Continental
+DES640,Bali,Indonesia,Asia,Beach,15000,4.5,Tropical
+DES641,Paris,France,Europe,Cultural,22000,4.4,Temperate
+DES642,Paris,France,Europe,Cultural,22000,4.5,Temperate
+DES643,Istanbul,Turkey,Europe,Cultural,20000,4,Mediterranean
+DES644,Barcelona,Spain,Europe,Beach & Cultural,21000,4.4,Mediterranean
+DES645,Dubai,UAE,Middle East,Luxury,20000,4.2,Desert
+DES646,Paris,France,Europe,Cultural,22000,4.2,Temperate
+DES647,Bali,Indonesia,Asia,Beach,15000,4.3,Tropical
+DES648,Dubai,UAE,Middle East,Luxury,20000,4.3,Desert
+DES649,ZRH,Switzerland,Europe,Cultural,24000,4.1,Continental
+DES650,TKY,Japan,Asia,Cultural,25000,4.6,Humid Subtropical
+DES651,Sydney,Australia,Australia,Adventure,24000,4.3,Temperate
+DES652,Bali,Indonesia,Asia,Beach,15000,4.8,Tropical
+DES653,Sydney,Australia,Australia,Adventure,24000,4.2,Temperate
+DES654,Istanbul,Turkey,Europe,Cultural,20000,4.2,Mediterranean
+DES655,TKY,Japan,Asia,Cultural,25000,4.6,Humid Subtropical
+DES656,London,UK,Europe,Cultural,23000,4.6,Temperate
+DES657,Istanbul,Turkey,Europe,Cultural,20000,4.5,Mediterranean
+DES658,Paris,France,Europe,Cultural,22000,4.2,Temperate
+DES659,Istanbul,Turkey,Europe,Cultural,20000,4,Mediterranean
+DES660,Barcelona,Spain,Europe,Beach & Cultural,21000,4.4,Mediterranean
+DES661,London,UK,Europe,Cultural,23000,4.7,Temperate
+DES662,Bali,Indonesia,Asia,Beach,15000,4.4,Tropical
+DES663,ZRH,Switzerland,Europe,Cultural,24000,4.2,Continental
+DES664,Barcelona,Spain,Europe,Beach & Cultural,21000,4.2,Mediterranean
+DES665,Dubai,UAE,Middle East,Luxury,20000,4.1,Desert
+DES666,Istanbul,Turkey,Europe,Cultural,20000,4.2,Mediterranean
+DES667,London,UK,Europe,Cultural,23000,4.9,Temperate
+DES668,Barcelona,Spain,Europe,Beach & Cultural,21000,4.5,Mediterranean
+DES669,Sydney,Australia,Australia,Adventure,24000,4.8,Temperate
+DES670,Bali,Indonesia,Asia,Beach,15000,4.3,Tropical
+DES671,Dubai,UAE,Middle East,Luxury,20000,4.3,Desert
+DES672,Paris,France,Europe,Cultural,22000,4.3,Temperate
+DES673,London,UK,Europe,Cultural,23000,4.9,Temperate
+DES674,TKY,Japan,Asia,Cultural,25000,4.6,Humid Subtropical
+DES675,Barcelona,Spain,Europe,Beach & Cultural,21000,4.1,Mediterranean
+DES676,Istanbul,Turkey,Europe,Cultural,20000,4.1,Mediterranean
+DES677,Sydney,Australia,Australia,Adventure,24000,4.3,Temperate
+DES678,Paris,France,Europe,Cultural,22000,4.6,Temperate
+DES679,Istanbul,Turkey,Europe,Cultural,20000,3.9,Mediterranean
+DES680,TKY,Japan,Asia,Cultural,25000,4.6,Humid Subtropical
+DES681,London,UK,Europe,Cultural,23000,4.6,Temperate
+DES682,Paris,France,Europe,Cultural,22000,4.5,Temperate
+DES683,Dubai,UAE,Middle East,Luxury,20000,4.5,Desert
+DES684,Barcelona,Spain,Europe,Beach & Cultural,21000,4.3,Mediterranean
+DES685,TKY,Japan,Asia,Cultural,25000,4.4,Humid Subtropical
+DES686,Barcelona,Spain,Europe,Beach & Cultural,21000,4.5,Mediterranean
+DES687,TKY,Japan,Asia,Cultural,25000,4.8,Humid Subtropical
+DES688,London,UK,Europe,Cultural,23000,4.5,Temperate
+DES689,Barcelona,Spain,Europe,Beach & Cultural,21000,4.1,Mediterranean
+DES690,Sydney,Australia,Australia,Adventure,24000,4.3,Temperate
+DES691,Sydney,Australia,Australia,Adventure,24000,4.3,Temperate
+DES692,Bali,Indonesia,Asia,Beach,15000,4.4,Tropical
+DES693,Bali,Indonesia,Asia,Beach,15000,4.7,Tropical
+DES694,Paris,France,Europe,Cultural,22000,4.6,Temperate
+DES695,London,UK,Europe,Cultural,23000,4.5,Temperate
+DES696,London,UK,Europe,Cultural,23000,4.5,Temperate
+DES697,London,UK,Europe,Cultural,23000,4.3,Temperate
+DES698,London,UK,Europe,Cultural,23000,4.5,Temperate
+DES699,ZRH,Switzerland,Europe,Cultural,24000,4.6,Continental
+DES700,TKY,Japan,Asia,Cultural,25000,4.8,Humid Subtropical
+DES701,Sydney,Australia,Australia,Adventure,24000,4.3,Temperate
+DES702,Dubai,UAE,Middle East,Luxury,20000,4.2,Desert
+DES703,Istanbul,Turkey,Europe,Cultural,20000,4.5,Mediterranean
+DES704,Dubai,UAE,Middle East,Luxury,20000,4.3,Desert
+DES705,TKY,Japan,Asia,Cultural,25000,4.6,Humid Subtropical
+DES706,Istanbul,Turkey,Europe,Cultural,20000,4.4,Mediterranean
+DES707,Barcelona,Spain,Europe,Beach & Cultural,21000,4.4,Mediterranean
+DES708,Sydney,Australia,Australia,Adventure,24000,4.3,Temperate
+DES709,Bali,Indonesia,Asia,Beach,15000,4.4,Tropical
+DES710,Istanbul,Turkey,Europe,Cultural,20000,4.4,Mediterranean
+DES711,TKY,Japan,Asia,Cultural,25000,4.5,Humid Subtropical
+DES712,Bali,Indonesia,Asia,Beach,15000,4.5,Tropical
+DES713,Bali,Indonesia,Asia,Beach,15000,4.3,Tropical
+DES714,Paris,France,Europe,Cultural,22000,4.6,Temperate
+DES715,TKY,Japan,Asia,Cultural,25000,5,Humid Subtropical
+DES716,Dubai,UAE,Middle East,Luxury,20000,4.2,Desert
+DES717,Dubai,UAE,Middle East,Luxury,20000,4.3,Desert
+DES718,ZRH,Switzerland,Europe,Cultural,24000,4.2,Continental
+DES719,ZRH,Switzerland,Europe,Cultural,24000,4.3,Continental
+DES720,TKY,Japan,Asia,Cultural,25000,4.5,Humid Subtropical
+DES721,London,UK,Europe,Cultural,23000,4.7,Temperate
+DES722,Dubai,UAE,Middle East,Luxury,20000,4.4,Desert
+DES723,TKY,Japan,Asia,Cultural,25000,4.7,Humid Subtropical
+DES724,TKY,Japan,Asia,Cultural,25000,4.5,Humid Subtropical
+DES725,Istanbul,Turkey,Europe,Cultural,20000,4.4,Mediterranean
+DES726,Paris,France,Europe,Cultural,22000,4.5,Temperate
+DES727,London,UK,Europe,Cultural,23000,4.7,Temperate
+DES728,Istanbul,Turkey,Europe,Cultural,20000,4,Mediterranean
+DES729,Barcelona,Spain,Europe,Beach & Cultural,21000,4.3,Mediterranean
+DES730,Paris,France,Europe,Cultural,22000,4.6,Temperate
+DES731,ZRH,Switzerland,Europe,Cultural,24000,4.3,Continental
+DES732,ZRH,Switzerland,Europe,Cultural,24000,4.4,Continental
+DES733,London,UK,Europe,Cultural,23000,4.5,Temperate
+DES734,Paris,France,Europe,Cultural,22000,4.3,Temperate
+DES735,Bali,Indonesia,Asia,Beach,15000,4.9,Tropical
+DES736,Paris,France,Europe,Cultural,22000,4.3,Temperate
+DES737,ZRH,Switzerland,Europe,Cultural,24000,4.7,Continental
+DES738,TKY,Japan,Asia,Cultural,25000,4.5,Humid Subtropical
+DES739,Istanbul,Turkey,Europe,Cultural,20000,3.9,Mediterranean
+DES740,ZRH,Switzerland,Europe,Cultural,24000,4.7,Continental
+DES741,Sydney,Australia,Australia,Adventure,24000,4.6,Temperate
+DES742,Sydney,Australia,Australia,Adventure,24000,4.7,Temperate
+DES743,Istanbul,Turkey,Europe,Cultural,20000,4.1,Mediterranean
+DES744,Istanbul,Turkey,Europe,Cultural,20000,4.4,Mediterranean
+DES745,Istanbul,Turkey,Europe,Cultural,20000,4.5,Mediterranean
+DES746,Paris,France,Europe,Cultural,22000,4.6,Temperate
+DES747,Barcelona,Spain,Europe,Beach & Cultural,21000,4,Mediterranean
+DES748,ZRH,Switzerland,Europe,Cultural,24000,4.4,Continental
+DES749,Bali,Indonesia,Asia,Beach,15000,4.3,Tropical
+DES750,Bali,Indonesia,Asia,Beach,15000,4.8,Tropical
+DES751,TKY,Japan,Asia,Cultural,25000,4.5,Humid Subtropical
+DES752,London,UK,Europe,Cultural,23000,4.8,Temperate
+DES753,London,UK,Europe,Cultural,23000,4.8,Temperate
+DES754,Sydney,Australia,Australia,Adventure,24000,4.5,Temperate
+DES755,ZRH,Switzerland,Europe,Cultural,24000,4.5,Continental
+DES756,ZRH,Switzerland,Europe,Cultural,24000,4.3,Continental
+DES757,Dubai,UAE,Middle East,Luxury,20000,4.6,Desert
+DES758,Barcelona,Spain,Europe,Beach & Cultural,21000,4.5,Mediterranean
+DES759,Dubai,UAE,Middle East,Luxury,20000,4.2,Desert
+DES760,Barcelona,Spain,Europe,Beach & Cultural,21000,4.3,Mediterranean
+DES761,Dubai,UAE,Middle East,Luxury,20000,4.5,Desert
+DES762,Sydney,Australia,Australia,Adventure,24000,4.7,Temperate
+DES763,TKY,Japan,Asia,Cultural,25000,4.6,Humid Subtropical
+DES764,TKY,Japan,Asia,Cultural,25000,4.8,Humid Subtropical
+DES765,Istanbul,Turkey,Europe,Cultural,20000,4.2,Mediterranean
+DES766,Bali,Indonesia,Asia,Beach,15000,4.8,Tropical
+DES767,London,UK,Europe,Cultural,23000,4.4,Temperate
+DES768,Paris,France,Europe,Cultural,22000,4.3,Temperate
+DES769,Paris,France,Europe,Cultural,22000,4.6,Temperate
+DES770,Istanbul,Turkey,Europe,Cultural,20000,4.4,Mediterranean
+DES771,London,UK,Europe,Cultural,23000,4.4,Temperate
+DES772,Dubai,UAE,Middle East,Luxury,20000,4.2,Desert
+DES773,TKY,Japan,Asia,Cultural,25000,4.4,Humid Subtropical
+DES774,ZRH,Switzerland,Europe,Cultural,24000,4.4,Continental
+DES775,Bali,Indonesia,Asia,Beach,15000,4.5,Tropical
+DES776,Barcelona,Spain,Europe,Beach & Cultural,21000,4.5,Mediterranean
+DES777,Barcelona,Spain,Europe,Beach & Cultural,21000,4,Mediterranean
+DES778,TKY,Japan,Asia,Cultural,25000,4.4,Humid Subtropical
+DES779,Dubai,UAE,Middle East,Luxury,20000,4.1,Desert
+DES780,ZRH,Switzerland,Europe,Cultural,24000,4.2,Continental
+DES781,TKY,Japan,Asia,Cultural,25000,4.8,Humid Subtropical
+DES782,Barcelona,Spain,Europe,Beach & Cultural,21000,4.3,Mediterranean
+DES783,Sydney,Australia,Australia,Adventure,24000,4.4,Temperate
+DES784,Paris,France,Europe,Cultural,22000,4.5,Temperate
+DES785,Sydney,Australia,Australia,Adventure,24000,4.6,Temperate
+DES786,Barcelona,Spain,Europe,Beach & Cultural,21000,4.5,Mediterranean
+DES787,Istanbul,Turkey,Europe,Cultural,20000,4.4,Mediterranean
+DES788,Sydney,Australia,Australia,Adventure,24000,4.6,Temperate
+DES789,Barcelona,Spain,Europe,Beach & Cultural,21000,4.3,Mediterranean
+DES790,Paris,France,Europe,Cultural,22000,4.2,Temperate
+DES791,Sydney,Australia,Australia,Adventure,24000,4.8,Temperate
+DES792,Dubai,UAE,Middle East,Luxury,20000,4.5,Desert
+DES793,London,UK,Europe,Cultural,23000,4.4,Temperate
+DES794,Paris,France,Europe,Cultural,22000,4.2,Temperate
+DES795,London,UK,Europe,Cultural,23000,4.8,Temperate
+DES796,London,UK,Europe,Cultural,23000,4.4,Temperate
+DES797,Istanbul,Turkey,Europe,Cultural,20000,4.2,Mediterranean
+DES798,Bali,Indonesia,Asia,Beach,15000,4.7,Tropical
+DES799,TKY,Japan,Asia,Cultural,25000,4.6,Humid Subtropical
+DES800,Dubai,UAE,Middle East,Luxury,20000,4.1,Desert
+DES801,Paris,France,Europe,Cultural,22000,4.2,Temperate
+DES802,Bali,Indonesia,Asia,Beach,15000,4.3,Tropical
+DES803,Dubai,UAE,Middle East,Luxury,20000,4.4,Desert
+DES804,TKY,Japan,Asia,Cultural,25000,4.4,Humid Subtropical
+DES805,ZRH,Switzerland,Europe,Cultural,24000,4.4,Continental
+DES806,Paris,France,Europe,Cultural,22000,4.4,Temperate
+DES807,Dubai,UAE,Middle East,Luxury,20000,4.1,Desert
+DES808,TKY,Japan,Asia,Cultural,25000,4.7,Humid Subtropical
+DES809,TKY,Japan,Asia,Cultural,25000,4.4,Humid Subtropical
+DES810,Istanbul,Turkey,Europe,Cultural,20000,4,Mediterranean
+DES811,Istanbul,Turkey,Europe,Cultural,20000,4.2,Mediterranean
+DES812,Dubai,UAE,Middle East,Luxury,20000,4.5,Desert
+DES813,ZRH,Switzerland,Europe,Cultural,24000,4.2,Continental
+DES814,Istanbul,Turkey,Europe,Cultural,20000,4,Mediterranean
+DES815,Paris,France,Europe,Cultural,22000,4.6,Temperate
+DES816,Sydney,Australia,Australia,Adventure,24000,4.5,Temperate
+DES817,Dubai,UAE,Middle East,Luxury,20000,4.3,Desert
+DES818,Istanbul,Turkey,Europe,Cultural,20000,4.5,Mediterranean
+DES819,Bali,Indonesia,Asia,Beach,15000,4.5,Tropical
+DES820,Istanbul,Turkey,Europe,Cultural,20000,4.2,Mediterranean
+DES821,ZRH,Switzerland,Europe,Cultural,24000,4.1,Continental
+DES822,Sydney,Australia,Australia,Adventure,24000,4.7,Temperate
+DES823,Istanbul,Turkey,Europe,Cultural,20000,4,Mediterranean
+DES824,Istanbul,Turkey,Europe,Cultural,20000,4.1,Mediterranean
+DES825,ZRH,Switzerland,Europe,Cultural,24000,4.3,Continental
+DES826,Bali,Indonesia,Asia,Beach,15000,4.5,Tropical
+DES827,ZRH,Switzerland,Europe,Cultural,24000,4.5,Continental
+DES828,Sydney,Australia,Australia,Adventure,24000,4.2,Temperate
+DES829,Sydney,Australia,Australia,Adventure,24000,4.7,Temperate
+DES830,Sydney,Australia,Australia,Adventure,24000,4.6,Temperate
+DES831,ZRH,Switzerland,Europe,Cultural,24000,4.5,Continental
+DES832,London,UK,Europe,Cultural,23000,4.8,Temperate
+DES833,Bali,Indonesia,Asia,Beach,15000,4.6,Tropical
+DES834,Paris,France,Europe,Cultural,22000,4.7,Temperate
+DES835,Sydney,Australia,Australia,Adventure,24000,4.6,Temperate
+DES836,Barcelona,Spain,Europe,Beach & Cultural,21000,4,Mediterranean
+DES837,London,UK,Europe,Cultural,23000,4.7,Temperate
+DES838,Istanbul,Turkey,Europe,Cultural,20000,4.4,Mediterranean
+DES839,Bali,Indonesia,Asia,Beach,15000,4.8,Tropical
+DES840,Paris,France,Europe,Cultural,22000,4.6,Temperate
+DES841,Sydney,Australia,Australia,Adventure,24000,4.5,Temperate
+DES842,Sydney,Australia,Australia,Adventure,24000,4.7,Temperate
+DES843,ZRH,Switzerland,Europe,Cultural,24000,4.6,Continental
+DES844,Istanbul,Turkey,Europe,Cultural,20000,3.9,Mediterranean
+DES845,Dubai,UAE,Middle East,Luxury,20000,4.3,Desert
+DES846,TKY,Japan,Asia,Cultural,25000,4.7,Humid Subtropical
+DES847,Dubai,UAE,Middle East,Luxury,20000,4.2,Desert
+DES848,Barcelona,Spain,Europe,Beach & Cultural,21000,4,Mediterranean
+DES849,Dubai,UAE,Middle East,Luxury,20000,4.3,Desert
+DES850,ZRH,Switzerland,Europe,Cultural,24000,4.6,Continental
+DES851,Bali,Indonesia,Asia,Beach,15000,4.8,Tropical
+DES852,Dubai,UAE,Middle East,Luxury,20000,4.6,Desert
+DES853,TKY,Japan,Asia,Cultural,25000,4.9,Humid Subtropical
+DES854,Istanbul,Turkey,Europe,Cultural,20000,4,Mediterranean
+DES855,London,UK,Europe,Cultural,23000,4.6,Temperate
+DES856,Sydney,Australia,Australia,Adventure,24000,4.6,Temperate
+DES857,Istanbul,Turkey,Europe,Cultural,20000,3.9,Mediterranean
+DES858,TKY,Japan,Asia,Cultural,25000,4.5,Humid Subtropical
+DES859,Bali,Indonesia,Asia,Beach,15000,4.8,Tropical
+DES860,Sydney,Australia,Australia,Adventure,24000,4.5,Temperate
+DES861,Istanbul,Turkey,Europe,Cultural,20000,3.9,Mediterranean
+DES862,London,UK,Europe,Cultural,23000,4.7,Temperate
+DES863,Dubai,UAE,Middle East,Luxury,20000,4.7,Desert
+DES864,Dubai,UAE,Middle East,Luxury,20000,4.4,Desert
+DES865,Paris,France,Europe,Cultural,22000,4.6,Temperate
+DES866,Istanbul,Turkey,Europe,Cultural,20000,4,Mediterranean
+DES867,Bali,Indonesia,Asia,Beach,15000,4.9,Tropical
+DES868,Dubai,UAE,Middle East,Luxury,20000,4.5,Desert
+DES869,London,UK,Europe,Cultural,23000,4.3,Temperate
+DES870,London,UK,Europe,Cultural,23000,4.7,Temperate
+DES871,TKY,Japan,Asia,Cultural,25000,4.8,Humid Subtropical
+DES872,Barcelona,Spain,Europe,Beach & Cultural,21000,4,Mediterranean
+DES873,Bali,Indonesia,Asia,Beach,15000,4.4,Tropical
+DES874,ZRH,Switzerland,Europe,Cultural,24000,4.2,Continental
+DES875,London,UK,Europe,Cultural,23000,4.4,Temperate
+DES876,Dubai,UAE,Middle East,Luxury,20000,4.5,Desert
+DES877,ZRH,Switzerland,Europe,Cultural,24000,4.7,Continental
+DES878,Sydney,Australia,Australia,Adventure,24000,4.5,Temperate
+DES879,Barcelona,Spain,Europe,Beach & Cultural,21000,4,Mediterranean
+DES880,Paris,France,Europe,Cultural,22000,4.5,Temperate
+DES881,Barcelona,Spain,Europe,Beach & Cultural,21000,4.6,Mediterranean
+DES882,Istanbul,Turkey,Europe,Cultural,20000,4.5,Mediterranean
+DES883,London,UK,Europe,Cultural,23000,4.5,Temperate
+DES884,Bali,Indonesia,Asia,Beach,15000,4.7,Tropical
+DES885,Sydney,Australia,Australia,Adventure,24000,4.3,Temperate
+DES886,Barcelona,Spain,Europe,Beach & Cultural,21000,4.2,Mediterranean
+DES887,Barcelona,Spain,Europe,Beach & Cultural,21000,4.2,Mediterranean
+DES888,Sydney,Australia,Australia,Adventure,24000,4.5,Temperate
+DES889,ZRH,Switzerland,Europe,Cultural,24000,4.4,Continental
+DES890,London,UK,Europe,Cultural,23000,4.8,Temperate
+DES891,Istanbul,Turkey,Europe,Cultural,20000,4,Mediterranean
+DES892,Sydney,Australia,Australia,Adventure,24000,4.8,Temperate
+DES893,Bali,Indonesia,Asia,Beach,15000,4.6,Tropical
+DES894,TKY,Japan,Asia,Cultural,25000,4.5,Humid Subtropical
+DES895,Dubai,UAE,Middle East,Luxury,20000,4.3,Desert
+DES896,Barcelona,Spain,Europe,Beach & Cultural,21000,4.6,Mediterranean
+DES897,TKY,Japan,Asia,Cultural,25000,4.4,Humid Subtropical
+DES898,Istanbul,Turkey,Europe,Cultural,20000,4.1,Mediterranean
+DES899,Barcelona,Spain,Europe,Beach & Cultural,21000,4,Mediterranean
+DES900,Istanbul,Turkey,Europe,Cultural,20000,4.2,Mediterranean
+DES901,TKY,Japan,Asia,Cultural,25000,4.5,Humid Subtropical
+DES902,TKY,Japan,Asia,Cultural,25000,4.9,Humid Subtropical
+DES903,TKY,Japan,Asia,Cultural,25000,4.8,Humid Subtropical
+DES904,Paris,France,Europe,Cultural,22000,4.7,Temperate
+DES905,Barcelona,Spain,Europe,Beach & Cultural,21000,4.3,Mediterranean
+DES906,Bali,Indonesia,Asia,Beach,15000,4.6,Tropical
+DES907,Paris,France,Europe,Cultural,22000,4.7,Temperate
+DES908,Paris,France,Europe,Cultural,22000,4.4,Temperate
+DES909,Dubai,UAE,Middle East,Luxury,20000,4.2,Desert
+DES910,London,UK,Europe,Cultural,23000,4.5,Temperate
+DES911,Sydney,Australia,Australia,Adventure,24000,4.3,Temperate
+DES912,Sydney,Australia,Australia,Adventure,24000,4.4,Temperate
+DES913,Bali,Indonesia,Asia,Beach,15000,4.7,Tropical
+DES914,Paris,France,Europe,Cultural,22000,4.2,Temperate
+DES915,Dubai,UAE,Middle East,Luxury,20000,4.1,Desert
+DES916,Sydney,Australia,Australia,Adventure,24000,4.6,Temperate
+DES917,TKY,Japan,Asia,Cultural,25000,4.9,Humid Subtropical
+DES918,ZRH,Switzerland,Europe,Cultural,24000,4.3,Continental
+DES919,Sydney,Australia,Australia,Adventure,24000,4.4,Temperate
+DES920,Istanbul,Turkey,Europe,Cultural,20000,4.2,Mediterranean
+DES921,London,UK,Europe,Cultural,23000,4.4,Temperate
+DES922,ZRH,Switzerland,Europe,Cultural,24000,4.5,Continental
+DES923,Barcelona,Spain,Europe,Beach & Cultural,21000,4.5,Mediterranean
+DES924,London,UK,Europe,Cultural,23000,4.7,Temperate
+DES925,Barcelona,Spain,Europe,Beach & Cultural,21000,4.2,Mediterranean
+DES926,Barcelona,Spain,Europe,Beach & Cultural,21000,4.6,Mediterranean
+DES927,Dubai,UAE,Middle East,Luxury,20000,4.7,Desert
+DES928,Istanbul,Turkey,Europe,Cultural,20000,4.4,Mediterranean
+DES929,ZRH,Switzerland,Europe,Cultural,24000,4.6,Continental
+DES930,Istanbul,Turkey,Europe,Cultural,20000,4.4,Mediterranean
+DES931,Barcelona,Spain,Europe,Beach & Cultural,21000,4.1,Mediterranean
+DES932,ZRH,Switzerland,Europe,Cultural,24000,4.3,Continental
+DES933,Bali,Indonesia,Asia,Beach,15000,4.4,Tropical
+DES934,Paris,France,Europe,Cultural,22000,4.4,Temperate
+DES935,Sydney,Australia,Australia,Adventure,24000,4.6,Temperate
+DES936,Paris,France,Europe,Cultural,22000,4.2,Temperate
+DES937,Dubai,UAE,Middle East,Luxury,20000,4.2,Desert
+DES938,ZRH,Switzerland,Europe,Cultural,24000,4.2,Continental
+DES939,Dubai,UAE,Middle East,Luxury,20000,4.5,Desert
+DES940,Dubai,UAE,Middle East,Luxury,20000,4.2,Desert
+DES941,Bali,Indonesia,Asia,Beach,15000,4.6,Tropical
+DES942,Istanbul,Turkey,Europe,Cultural,20000,4.3,Mediterranean
+DES943,Dubai,UAE,Middle East,Luxury,20000,4.4,Desert
+DES944,London,UK,Europe,Cultural,23000,4.6,Temperate
+DES945,Sydney,Australia,Australia,Adventure,24000,4.4,Temperate
+DES946,ZRH,Switzerland,Europe,Cultural,24000,4.3,Continental
+DES947,Istanbul,Turkey,Europe,Cultural,20000,4.3,Mediterranean
+DES948,Paris,France,Europe,Cultural,22000,4.3,Temperate
+DES949,ZRH,Switzerland,Europe,Cultural,24000,4.5,Continental
+DES950,ZRH,Switzerland,Europe,Cultural,24000,4.6,Continental
+DES951,Dubai,UAE,Middle East,Luxury,20000,4.5,Desert
+DES952,Istanbul,Turkey,Europe,Cultural,20000,4.4,Mediterranean
+DES953,Bali,Indonesia,Asia,Beach,15000,4.8,Tropical
+DES954,ZRH,Switzerland,Europe,Cultural,24000,4.4,Continental
+DES955,Sydney,Australia,Australia,Adventure,24000,4.3,Temperate
+DES956,Istanbul,Turkey,Europe,Cultural,20000,4.3,Mediterranean
+DES957,Dubai,UAE,Middle East,Luxury,20000,4.4,Desert
+DES958,TKY,Japan,Asia,Cultural,25000,4.6,Humid Subtropical
+DES959,Bali,Indonesia,Asia,Beach,15000,4.5,Tropical
+DES960,Istanbul,Turkey,Europe,Cultural,20000,4.5,Mediterranean
+DES961,TKY,Japan,Asia,Cultural,25000,4.9,Humid Subtropical
+DES962,Barcelona,Spain,Europe,Beach & Cultural,21000,4.1,Mediterranean
+DES963,ZRH,Switzerland,Europe,Cultural,24000,4.2,Continental
+DES964,Sydney,Australia,Australia,Adventure,24000,4.4,Temperate
+DES965,Paris,France,Europe,Cultural,22000,4.2,Temperate
+DES966,Istanbul,Turkey,Europe,Cultural,20000,4.5,Mediterranean
+DES967,Sydney,Australia,Australia,Adventure,24000,4.3,Temperate
+DES968,ZRH,Switzerland,Europe,Cultural,24000,4.5,Continental
+DES969,London,UK,Europe,Cultural,23000,4.4,Temperate
+DES970,Barcelona,Spain,Europe,Beach & Cultural,21000,4.5,Mediterranean
+DES971,Dubai,UAE,Middle East,Luxury,20000,4.4,Desert
+DES972,Barcelona,Spain,Europe,Beach & Cultural,21000,4,Mediterranean
+DES973,Istanbul,Turkey,Europe,Cultural,20000,4.1,Mediterranean
+DES974,Istanbul,Turkey,Europe,Cultural,20000,4.2,Mediterranean
+DES975,Sydney,Australia,Australia,Adventure,24000,4.2,Temperate
+DES976,Barcelona,Spain,Europe,Beach & Cultural,21000,4.5,Mediterranean
+DES977,ZRH,Switzerland,Europe,Cultural,24000,4.2,Continental
+DES978,Paris,France,Europe,Cultural,22000,4.8,Temperate
+DES979,London,UK,Europe,Cultural,23000,4.5,Temperate
+DES980,Bali,Indonesia,Asia,Beach,15000,4.5,Tropical
+DES981,Sydney,Australia,Australia,Adventure,24000,4.5,Temperate
+DES982,Barcelona,Spain,Europe,Beach & Cultural,21000,4.4,Mediterranean
+DES983,Bali,Indonesia,Asia,Beach,15000,4.7,Tropical
+DES984,Paris,France,Europe,Cultural,22000,4.4,Temperate
+DES985,Sydney,Australia,Australia,Adventure,24000,4.8,Temperate
+DES986,Dubai,UAE,Middle East,Luxury,20000,4.1,Desert
+DES987,Dubai,UAE,Middle East,Luxury,20000,4.6,Desert
+DES988,Paris,France,Europe,Cultural,22000,4.2,Temperate
+DES989,Barcelona,Spain,Europe,Beach & Cultural,21000,4.2,Mediterranean
+DES990,Barcelona,Spain,Europe,Beach & Cultural,21000,4.3,Mediterranean
+DES991,Paris,France,Europe,Cultural,22000,4.3,Temperate
+DES992,TKY,Japan,Asia,Cultural,25000,4.5,Humid Subtropical
+DES993,Istanbul,Turkey,Europe,Cultural,20000,4,Mediterranean
+DES994,Sydney,Australia,Australia,Adventure,24000,4.3,Temperate
+DES995,ZRH,Switzerland,Europe,Cultural,24000,4.4,Continental
+DES996,Sydney,Australia,Australia,Adventure,24000,4.4,Temperate
+DES997,Paris,France,Europe,Cultural,22000,4.7,Temperate
+DES998,TKY,Japan,Asia,Cultural,25000,4.4,Humid Subtropical
+DES999,Dubai,UAE,Middle East,Luxury,20000,4.6,Desert
+DES1000,London,UK,Europe,Cultural,23000,4.7,Temperate
